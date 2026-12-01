@@ -1,0 +1,85 @@
+{
+  "common": {
+    "n": 7,
+    "state": "Cluster",
+    "noise": "global_white",
+    "structure": "FSEP",
+    "alpha": 0.5,
+    "white_floor": 0.0,
+    "start": 0.9921875,
+    "seed": 42,
+    "symmetry": "auto",
+    "warm_start": true,
+    "use_exclusion": true,
+    "restarts": 2,
+    "phases": [
+      [
+        0.03,
+        1000
+      ],
+      [
+        0.003,
+        1000
+      ],
+      [
+        0.0003,
+        500
+      ]
+    ],
+    "numerical_goal": 1e-09,
+    "max_trials": null,
+    "max_attempts": null,
+    "min_step": null,
+    "max_partitions": 256,
+    "verbose": false
+  },
+  "cases": [
+    {
+      "case": "K16_L600_high",
+      "k": 16,
+      "lbfgs_steps": 600,
+      "precision": "high"
+    },
+    {
+      "case": "K32_L600_high",
+      "k": 32,
+      "lbfgs_steps": 600,
+      "precision": "high"
+    },
+    {
+      "case": "K64_L600_high",
+      "k": 64,
+      "lbfgs_steps": 600,
+      "precision": "high"
+    }
+  ],
+  "environment": {
+    "python": "3.10.6",
+    "packages": {
+      "qutip": "5.0.0a2",
+      "numpy": "1.26.3",
+      "scipy": "1.11.4",
+      "jax": "0.5.3",
+      "jaxlib": "0.5.3",
+      "optax": "0.2.8"
+    }
+  },
+  "source_sha256": {
+    "noise_search.py": "ba9181923398d1c4e421c885b35920e79653b890fdf4333314170a4727509373",
+    "noise_certify.py": "7db90241d38b0b40cd48d9c97a5654db5fd18480393aeaf594ec24304c2306cd",
+    "noise_models.py": "d807b59ac792c0c56421c9d35a3ba01fc61a12b4a9e5fe493dfc765df246f599",
+    "target_optimizer.py": "490ea5a7a5c0d5d457f5e381dacf5138ab11cfe2697eddb85876ffccbd6fdb98",
+    "structure_spec.py": "b382e31c1a511de099604c78511dd21371a8de95b2563b694acd44695371c2b3",
+    "structure_models.py": "86ca8b5fd48ac6f7ca13535231b5f31d80c1669ed2015515f7a6f0511ce36331",
+    "separability_jax.py": "91f50bc70437b6884810b96d5853f24d06387f0c4cbaaf7cbebc5f00f7660492",
+    "certify.py": "9b4d788517acd4146eea646c5a972bc2c273369f59b76c6a666817b4220e78fc",
+    "certify_structures.py": "5a84fda2807bb65834cd720ea4f370c5966792e70c3e674e91f4723746508d35"
+  },
+  "runner_sha256": "4d174f7279e0eb5e47ce61001a13f819c42cb12323db2af14f84c697b30dff16",
+  "selection_rule": {
+    "relative_visibility_slack": 0.001,
+    "minimum_absolute_slack": 1e-08,
+    "time_competitive_factor": 1.1
+  },
+  "plan_id": "7b47af3cab7b"
+}

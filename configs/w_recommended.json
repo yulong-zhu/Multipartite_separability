@@ -1,0 +1,1233 @@
+{
+  "format": "w_fsep_empirical_profiles_v1",
+  "date": "2026-11-30",
+  "study_path": "results/w_study_20261130",
+  "scope": "W states, global white noise, full separability, N=3..10",
+  "qualification": "Best among tested finite-budget settings, no global-optimum guarantee. Quality selected at seed42 and tested with43/44. Economy is fastest seed42 candidate within0.01% of quality lower bound.",
+  "profiles": {
+    "3": {
+      "quality": {
+        "config": {
+          "mode": "search",
+          "seed": 42,
+          "model": {
+            "n": 3,
+            "state": "W",
+            "structure": "FSEP",
+            "k": 32,
+            "symmetry": "orbit"
+          },
+          "trial": {
+            "p_test": "ppt"
+          },
+          "fit": {
+            "phases": [
+              [
+                0.03,
+                1000
+              ],
+              [
+                0.003,
+                1000
+              ],
+              [
+                0.0003,
+                500
+              ]
+            ],
+            "lbfgs_steps": 1200,
+            "residual_goal": 1e-09,
+            "adam_epsilon": 1e-14,
+            "cosine_decay": true,
+            "chunk_size": 50,
+            "lbfgs_scale": 1000000.0
+          },
+          "search": {
+            "step": 0.020958928989037215,
+            "min_step": 2.095892898903721e-07,
+            "max_trials": 30,
+            "max_attempts": 40,
+            "restarts": 2
+          },
+          "output": "results"
+        },
+        "case_id": "N03_K032_high_s42",
+        "observed_lower_seed42": 0.17797370920107186,
+        "seconds_seed42": 22.901471300021512,
+        "source_sha256": {
+          "run.py": "94ef0ba4835e56fcb0dd892048009cbf3b4cf23965e67e7032755bb4ac90a7d3",
+          "p0.py": "6262886497f1b6f1072692fd45d39501e5cab486b1c56be1bf6b3aba49b9f427",
+          "separability/__init__.py": "b26b5bef68da9582865783c5c5b7f837c8df3e9d8111ca29eada6c2e3960d78c",
+          "separability/certification.py": "6e7a5aa555b0db940578c8d4f895ed2a00a0ba69cb1ad8eac7f0bb404ae14d4a",
+          "separability/ensemble.py": "ba5341e71afc92942b9d8583cc18c1bb9018d5bbf4ac6b5c3d4b478a0e0b9e5f",
+          "separability/intervals.py": "400ab6e153035438094a4666f21b3a237d0984c55cb19e49d15995ee875598fe",
+          "separability/metrics.py": "2e01d104ce8e885842294074d875dc4594517cdb691f41b768e8b89145b1012d",
+          "separability/optimization.py": "b09e7d262b43f2439d12fd4f3258a91f09baf9e4e8a3b1c675049a097aa1f6b0",
+          "separability/records.py": "2fc14ae259129219d2a6f61e3c50dd6a44584598403291d891fd7b19e762543e",
+          "separability/states/__init__.py": "3311dbe415231068aca699a826b43081e117cca442d8b547e94b5addd46d43cd",
+          "separability/states/_common.py": "a221d26a83c3115a29afb7e4051e5af74951d6b18bfab622b1e59879048a77c1",
+          "separability/states/cluster.py": "e725b225935cec0188dfd502eef7001a0d27e26cf4b62c4ec3f66178a331a778",
+          "separability/states/dicke.py": "b32ab4126bd568d5cba81144681036a1d2c4272309898d597d12fd89790e8f4f",
+          "separability/states/ghz.py": "17624830df4320f3fae59bcf99de4cffc0bd7d65d375901de1e65ec713f00cd4",
+          "separability/states/w.py": "58ad8562c2b25547689d90140d9e3cc01b9bd50ae0393a5368f5ba4f318e11fd",
+          "separability/structures.py": "09302441f0792bbc6e4e08712824826621927f8831aad7dce94dde54bf8ae437",
+          "separability/symmetry.py": "cce1136dd1222f16c34ba92b4ea551f437cadb99bf0dd2ad88086b300ae2785f",
+          "separability/workflow.py": "2c1e2bdbb1c22285d2e65bfe758c18f4a860a683e2f3ff4094e82a19a235ca50"
+        },
+        "note": "Only config is passed to run_experiment; observed lower and source record are provenance, never optimizer inputs."
+      },
+      "economy": {
+        "config": {
+          "mode": "search",
+          "seed": 42,
+          "model": {
+            "n": 3,
+            "state": "W",
+            "structure": "FSEP",
+            "k": 32,
+            "symmetry": "orbit"
+          },
+          "trial": {
+            "p_test": "ppt"
+          },
+          "fit": {
+            "phases": [
+              [
+                0.03,
+                1000
+              ],
+              [
+                0.003,
+                1000
+              ],
+              [
+                0.0003,
+                500
+              ]
+            ],
+            "lbfgs_steps": 1200,
+            "residual_goal": 1e-09,
+            "adam_epsilon": 1e-14,
+            "cosine_decay": true,
+            "chunk_size": 50,
+            "lbfgs_scale": 1000000.0
+          },
+          "search": {
+            "step": 0.020958928989037215,
+            "min_step": 2.095892898903721e-07,
+            "max_trials": 30,
+            "max_attempts": 40,
+            "restarts": 2
+          },
+          "output": "results"
+        },
+        "case_id": "N03_K032_high_s42",
+        "observed_lower_seed42": 0.17797370920107186,
+        "seconds_seed42": 22.901471300021512,
+        "source_sha256": {
+          "run.py": "94ef0ba4835e56fcb0dd892048009cbf3b4cf23965e67e7032755bb4ac90a7d3",
+          "p0.py": "6262886497f1b6f1072692fd45d39501e5cab486b1c56be1bf6b3aba49b9f427",
+          "separability/__init__.py": "b26b5bef68da9582865783c5c5b7f837c8df3e9d8111ca29eada6c2e3960d78c",
+          "separability/certification.py": "6e7a5aa555b0db940578c8d4f895ed2a00a0ba69cb1ad8eac7f0bb404ae14d4a",
+          "separability/ensemble.py": "ba5341e71afc92942b9d8583cc18c1bb9018d5bbf4ac6b5c3d4b478a0e0b9e5f",
+          "separability/intervals.py": "400ab6e153035438094a4666f21b3a237d0984c55cb19e49d15995ee875598fe",
+          "separability/metrics.py": "2e01d104ce8e885842294074d875dc4594517cdb691f41b768e8b89145b1012d",
+          "separability/optimization.py": "b09e7d262b43f2439d12fd4f3258a91f09baf9e4e8a3b1c675049a097aa1f6b0",
+          "separability/records.py": "2fc14ae259129219d2a6f61e3c50dd6a44584598403291d891fd7b19e762543e",
+          "separability/states/__init__.py": "3311dbe415231068aca699a826b43081e117cca442d8b547e94b5addd46d43cd",
+          "separability/states/_common.py": "a221d26a83c3115a29afb7e4051e5af74951d6b18bfab622b1e59879048a77c1",
+          "separability/states/cluster.py": "e725b225935cec0188dfd502eef7001a0d27e26cf4b62c4ec3f66178a331a778",
+          "separability/states/dicke.py": "b32ab4126bd568d5cba81144681036a1d2c4272309898d597d12fd89790e8f4f",
+          "separability/states/ghz.py": "17624830df4320f3fae59bcf99de4cffc0bd7d65d375901de1e65ec713f00cd4",
+          "separability/states/w.py": "58ad8562c2b25547689d90140d9e3cc01b9bd50ae0393a5368f5ba4f318e11fd",
+          "separability/structures.py": "09302441f0792bbc6e4e08712824826621927f8831aad7dce94dde54bf8ae437",
+          "separability/symmetry.py": "cce1136dd1222f16c34ba92b4ea551f437cadb99bf0dd2ad88086b300ae2785f",
+          "separability/workflow.py": "2c1e2bdbb1c22285d2e65bfe758c18f4a860a683e2f3ff4094e82a19a235ca50"
+        },
+        "note": "Only config is passed to run_experiment; observed lower and source record are provenance, never optimizer inputs."
+      },
+      "quality_seed_check": {
+        "independent_seeds": [
+          42,
+          43,
+          44
+        ],
+        "lower_min": 0.1779737051858793,
+        "lower_median": 0.17797370920107186,
+        "lower_max": 0.17797370936191131,
+        "seconds_median": 22.901471300021512
+      }
+    },
+    "4": {
+      "quality": {
+        "config": {
+          "mode": "search",
+          "seed": 42,
+          "model": {
+            "n": 4,
+            "state": "W",
+            "structure": "FSEP",
+            "k": 16,
+            "symmetry": "orbit"
+          },
+          "trial": {
+            "p_test": "ppt"
+          },
+          "fit": {
+            "phases": [
+              [
+                0.03,
+                1000
+              ],
+              [
+                0.003,
+                1000
+              ],
+              [
+                0.0003,
+                500
+              ]
+            ],
+            "lbfgs_steps": 1200,
+            "residual_goal": 1e-09,
+            "adam_epsilon": 1e-14,
+            "cosine_decay": true,
+            "chunk_size": 50,
+            "lbfgs_scale": 1000000.0
+          },
+          "search": {
+            "step": 0.011111111111111112,
+            "min_step": 1.1111111111111111e-07,
+            "max_trials": 30,
+            "max_attempts": 40,
+            "restarts": 2
+          },
+          "output": "results"
+        },
+        "case_id": "N04_K016_high_s42",
+        "observed_lower_seed42": 0.0926100084412104,
+        "seconds_seed42": 23.685598800017033,
+        "source_sha256": {
+          "run.py": "94ef0ba4835e56fcb0dd892048009cbf3b4cf23965e67e7032755bb4ac90a7d3",
+          "p0.py": "6262886497f1b6f1072692fd45d39501e5cab486b1c56be1bf6b3aba49b9f427",
+          "separability/__init__.py": "b26b5bef68da9582865783c5c5b7f837c8df3e9d8111ca29eada6c2e3960d78c",
+          "separability/certification.py": "6e7a5aa555b0db940578c8d4f895ed2a00a0ba69cb1ad8eac7f0bb404ae14d4a",
+          "separability/ensemble.py": "ba5341e71afc92942b9d8583cc18c1bb9018d5bbf4ac6b5c3d4b478a0e0b9e5f",
+          "separability/intervals.py": "400ab6e153035438094a4666f21b3a237d0984c55cb19e49d15995ee875598fe",
+          "separability/metrics.py": "2e01d104ce8e885842294074d875dc4594517cdb691f41b768e8b89145b1012d",
+          "separability/optimization.py": "b09e7d262b43f2439d12fd4f3258a91f09baf9e4e8a3b1c675049a097aa1f6b0",
+          "separability/records.py": "2fc14ae259129219d2a6f61e3c50dd6a44584598403291d891fd7b19e762543e",
+          "separability/states/__init__.py": "3311dbe415231068aca699a826b43081e117cca442d8b547e94b5addd46d43cd",
+          "separability/states/_common.py": "a221d26a83c3115a29afb7e4051e5af74951d6b18bfab622b1e59879048a77c1",
+          "separability/states/cluster.py": "e725b225935cec0188dfd502eef7001a0d27e26cf4b62c4ec3f66178a331a778",
+          "separability/states/dicke.py": "b32ab4126bd568d5cba81144681036a1d2c4272309898d597d12fd89790e8f4f",
+          "separability/states/ghz.py": "17624830df4320f3fae59bcf99de4cffc0bd7d65d375901de1e65ec713f00cd4",
+          "separability/states/w.py": "58ad8562c2b25547689d90140d9e3cc01b9bd50ae0393a5368f5ba4f318e11fd",
+          "separability/structures.py": "09302441f0792bbc6e4e08712824826621927f8831aad7dce94dde54bf8ae437",
+          "separability/symmetry.py": "cce1136dd1222f16c34ba92b4ea551f437cadb99bf0dd2ad88086b300ae2785f",
+          "separability/workflow.py": "2c1e2bdbb1c22285d2e65bfe758c18f4a860a683e2f3ff4094e82a19a235ca50"
+        },
+        "note": "Only config is passed to run_experiment; observed lower and source record are provenance, never optimizer inputs."
+      },
+      "economy": {
+        "config": {
+          "mode": "search",
+          "seed": 42,
+          "model": {
+            "n": 4,
+            "state": "W",
+            "structure": "FSEP",
+            "k": 16,
+            "symmetry": "orbit"
+          },
+          "trial": {
+            "p_test": "ppt"
+          },
+          "fit": {
+            "phases": [
+              [
+                0.03,
+                300
+              ],
+              [
+                0.003,
+                300
+              ],
+              [
+                0.0003,
+                150
+              ]
+            ],
+            "lbfgs_steps": 600,
+            "residual_goal": 1e-09,
+            "adam_epsilon": 1e-14,
+            "cosine_decay": true,
+            "chunk_size": 50,
+            "lbfgs_scale": 1000000.0
+          },
+          "search": {
+            "step": 0.011111111111111112,
+            "min_step": 5.555555555555555e-05,
+            "max_trials": 30,
+            "max_attempts": 40,
+            "restarts": 2
+          },
+          "output": "results"
+        },
+        "case_id": "N04_K016_medium_s42",
+        "observed_lower_seed42": 0.09260791954247746,
+        "seconds_seed42": 14.391585000004852,
+        "source_sha256": {
+          "run.py": "94ef0ba4835e56fcb0dd892048009cbf3b4cf23965e67e7032755bb4ac90a7d3",
+          "p0.py": "6262886497f1b6f1072692fd45d39501e5cab486b1c56be1bf6b3aba49b9f427",
+          "separability/__init__.py": "b26b5bef68da9582865783c5c5b7f837c8df3e9d8111ca29eada6c2e3960d78c",
+          "separability/certification.py": "6e7a5aa555b0db940578c8d4f895ed2a00a0ba69cb1ad8eac7f0bb404ae14d4a",
+          "separability/ensemble.py": "ba5341e71afc92942b9d8583cc18c1bb9018d5bbf4ac6b5c3d4b478a0e0b9e5f",
+          "separability/intervals.py": "400ab6e153035438094a4666f21b3a237d0984c55cb19e49d15995ee875598fe",
+          "separability/metrics.py": "2e01d104ce8e885842294074d875dc4594517cdb691f41b768e8b89145b1012d",
+          "separability/optimization.py": "b09e7d262b43f2439d12fd4f3258a91f09baf9e4e8a3b1c675049a097aa1f6b0",
+          "separability/records.py": "2fc14ae259129219d2a6f61e3c50dd6a44584598403291d891fd7b19e762543e",
+          "separability/states/__init__.py": "3311dbe415231068aca699a826b43081e117cca442d8b547e94b5addd46d43cd",
+          "separability/states/_common.py": "a221d26a83c3115a29afb7e4051e5af74951d6b18bfab622b1e59879048a77c1",
+          "separability/states/cluster.py": "e725b225935cec0188dfd502eef7001a0d27e26cf4b62c4ec3f66178a331a778",
+          "separability/states/dicke.py": "b32ab4126bd568d5cba81144681036a1d2c4272309898d597d12fd89790e8f4f",
+          "separability/states/ghz.py": "17624830df4320f3fae59bcf99de4cffc0bd7d65d375901de1e65ec713f00cd4",
+          "separability/states/w.py": "58ad8562c2b25547689d90140d9e3cc01b9bd50ae0393a5368f5ba4f318e11fd",
+          "separability/structures.py": "09302441f0792bbc6e4e08712824826621927f8831aad7dce94dde54bf8ae437",
+          "separability/symmetry.py": "cce1136dd1222f16c34ba92b4ea551f437cadb99bf0dd2ad88086b300ae2785f",
+          "separability/workflow.py": "2c1e2bdbb1c22285d2e65bfe758c18f4a860a683e2f3ff4094e82a19a235ca50"
+        },
+        "note": "Only config is passed to run_experiment; observed lower and source record are provenance, never optimizer inputs."
+      },
+      "quality_seed_check": {
+        "independent_seeds": [
+          42,
+          43,
+          44
+        ],
+        "lower_min": 0.09260994815138668,
+        "lower_median": 0.0926100084412104,
+        "lower_max": 0.09261002154285278,
+        "seconds_median": 23.59126329998253
+      }
+    },
+    "5": {
+      "quality": {
+        "config": {
+          "mode": "search",
+          "seed": 42,
+          "model": {
+            "n": 5,
+            "state": "W",
+            "structure": "FSEP",
+            "k": 32,
+            "symmetry": "orbit"
+          },
+          "trial": {
+            "p_test": "ppt"
+          },
+          "fit": {
+            "phases": [
+              [
+                0.03,
+                1000
+              ],
+              [
+                0.003,
+                1000
+              ],
+              [
+                0.0003,
+                500
+              ]
+            ],
+            "lbfgs_steps": 1200,
+            "residual_goal": 1e-09,
+            "adam_epsilon": 1e-14,
+            "cosine_decay": true,
+            "chunk_size": 50,
+            "lbfgs_scale": 1000000.0
+          },
+          "search": {
+            "step": 0.00599637782064567,
+            "min_step": 5.996377820645669e-08,
+            "max_trials": 30,
+            "max_attempts": 40,
+            "restarts": 2
+          },
+          "output": "results"
+        },
+        "case_id": "N05_K032_high_s42",
+        "observed_lower_seed42": 0.04708396578086588,
+        "seconds_seed42": 95.86983899999177,
+        "source_sha256": {
+          "run.py": "94ef0ba4835e56fcb0dd892048009cbf3b4cf23965e67e7032755bb4ac90a7d3",
+          "p0.py": "6262886497f1b6f1072692fd45d39501e5cab486b1c56be1bf6b3aba49b9f427",
+          "separability/__init__.py": "b26b5bef68da9582865783c5c5b7f837c8df3e9d8111ca29eada6c2e3960d78c",
+          "separability/certification.py": "6e7a5aa555b0db940578c8d4f895ed2a00a0ba69cb1ad8eac7f0bb404ae14d4a",
+          "separability/ensemble.py": "ba5341e71afc92942b9d8583cc18c1bb9018d5bbf4ac6b5c3d4b478a0e0b9e5f",
+          "separability/intervals.py": "400ab6e153035438094a4666f21b3a237d0984c55cb19e49d15995ee875598fe",
+          "separability/metrics.py": "2e01d104ce8e885842294074d875dc4594517cdb691f41b768e8b89145b1012d",
+          "separability/optimization.py": "b09e7d262b43f2439d12fd4f3258a91f09baf9e4e8a3b1c675049a097aa1f6b0",
+          "separability/records.py": "2fc14ae259129219d2a6f61e3c50dd6a44584598403291d891fd7b19e762543e",
+          "separability/states/__init__.py": "3311dbe415231068aca699a826b43081e117cca442d8b547e94b5addd46d43cd",
+          "separability/states/_common.py": "a221d26a83c3115a29afb7e4051e5af74951d6b18bfab622b1e59879048a77c1",
+          "separability/states/cluster.py": "e725b225935cec0188dfd502eef7001a0d27e26cf4b62c4ec3f66178a331a778",
+          "separability/states/dicke.py": "b32ab4126bd568d5cba81144681036a1d2c4272309898d597d12fd89790e8f4f",
+          "separability/states/ghz.py": "17624830df4320f3fae59bcf99de4cffc0bd7d65d375901de1e65ec713f00cd4",
+          "separability/states/w.py": "58ad8562c2b25547689d90140d9e3cc01b9bd50ae0393a5368f5ba4f318e11fd",
+          "separability/structures.py": "09302441f0792bbc6e4e08712824826621927f8831aad7dce94dde54bf8ae437",
+          "separability/symmetry.py": "cce1136dd1222f16c34ba92b4ea551f437cadb99bf0dd2ad88086b300ae2785f",
+          "separability/workflow.py": "2c1e2bdbb1c22285d2e65bfe758c18f4a860a683e2f3ff4094e82a19a235ca50"
+        },
+        "note": "Only config is passed to run_experiment; observed lower and source record are provenance, never optimizer inputs."
+      },
+      "economy": {
+        "config": {
+          "mode": "search",
+          "seed": 42,
+          "model": {
+            "n": 5,
+            "state": "W",
+            "structure": "FSEP",
+            "k": 16,
+            "symmetry": "orbit"
+          },
+          "trial": {
+            "p_test": "ppt"
+          },
+          "fit": {
+            "phases": [
+              [
+                0.03,
+                300
+              ],
+              [
+                0.003,
+                300
+              ],
+              [
+                0.0003,
+                150
+              ]
+            ],
+            "lbfgs_steps": 600,
+            "residual_goal": 1e-09,
+            "adam_epsilon": 1e-14,
+            "cosine_decay": true,
+            "chunk_size": 50,
+            "lbfgs_scale": 1000000.0
+          },
+          "search": {
+            "step": 0.00599637782064567,
+            "min_step": 2.9981889103228347e-05,
+            "max_trials": 30,
+            "max_attempts": 40,
+            "restarts": 2
+          },
+          "output": "results"
+        },
+        "case_id": "N05_K016_medium_s42",
+        "observed_lower_seed42": 0.04708102802262346,
+        "seconds_seed42": 28.261505000002217,
+        "source_sha256": {
+          "run.py": "94ef0ba4835e56fcb0dd892048009cbf3b4cf23965e67e7032755bb4ac90a7d3",
+          "p0.py": "6262886497f1b6f1072692fd45d39501e5cab486b1c56be1bf6b3aba49b9f427",
+          "separability/__init__.py": "b26b5bef68da9582865783c5c5b7f837c8df3e9d8111ca29eada6c2e3960d78c",
+          "separability/certification.py": "6e7a5aa555b0db940578c8d4f895ed2a00a0ba69cb1ad8eac7f0bb404ae14d4a",
+          "separability/ensemble.py": "ba5341e71afc92942b9d8583cc18c1bb9018d5bbf4ac6b5c3d4b478a0e0b9e5f",
+          "separability/intervals.py": "400ab6e153035438094a4666f21b3a237d0984c55cb19e49d15995ee875598fe",
+          "separability/metrics.py": "2e01d104ce8e885842294074d875dc4594517cdb691f41b768e8b89145b1012d",
+          "separability/optimization.py": "b09e7d262b43f2439d12fd4f3258a91f09baf9e4e8a3b1c675049a097aa1f6b0",
+          "separability/records.py": "2fc14ae259129219d2a6f61e3c50dd6a44584598403291d891fd7b19e762543e",
+          "separability/states/__init__.py": "3311dbe415231068aca699a826b43081e117cca442d8b547e94b5addd46d43cd",
+          "separability/states/_common.py": "a221d26a83c3115a29afb7e4051e5af74951d6b18bfab622b1e59879048a77c1",
+          "separability/states/cluster.py": "e725b225935cec0188dfd502eef7001a0d27e26cf4b62c4ec3f66178a331a778",
+          "separability/states/dicke.py": "b32ab4126bd568d5cba81144681036a1d2c4272309898d597d12fd89790e8f4f",
+          "separability/states/ghz.py": "17624830df4320f3fae59bcf99de4cffc0bd7d65d375901de1e65ec713f00cd4",
+          "separability/states/w.py": "58ad8562c2b25547689d90140d9e3cc01b9bd50ae0393a5368f5ba4f318e11fd",
+          "separability/structures.py": "09302441f0792bbc6e4e08712824826621927f8831aad7dce94dde54bf8ae437",
+          "separability/symmetry.py": "cce1136dd1222f16c34ba92b4ea551f437cadb99bf0dd2ad88086b300ae2785f",
+          "separability/workflow.py": "2c1e2bdbb1c22285d2e65bfe758c18f4a860a683e2f3ff4094e82a19a235ca50"
+        },
+        "note": "Only config is passed to run_experiment; observed lower and source record are provenance, never optimizer inputs."
+      },
+      "quality_seed_check": {
+        "independent_seeds": [
+          42,
+          43,
+          44
+        ],
+        "lower_min": 0.0470832636813155,
+        "lower_median": 0.04708382210917492,
+        "lower_max": 0.04708396578086588,
+        "seconds_median": 95.48189759999514
+      }
+    },
+    "6": {
+      "quality": {
+        "config": {
+          "mode": "search",
+          "seed": 42,
+          "model": {
+            "n": 6,
+            "state": "W",
+            "structure": "FSEP",
+            "k": 32,
+            "symmetry": "orbit"
+          },
+          "trial": {
+            "p_test": "ppt"
+          },
+          "fit": {
+            "phases": [
+              [
+                0.03,
+                1000
+              ],
+              [
+                0.003,
+                1000
+              ],
+              [
+                0.0003,
+                500
+              ]
+            ],
+            "lbfgs_steps": 1200,
+            "residual_goal": 1e-09,
+            "adam_epsilon": 1e-14,
+            "cosine_decay": true,
+            "chunk_size": 50,
+            "lbfgs_scale": 1000000.0
+          },
+          "search": {
+            "step": 0.0030303030303030307,
+            "min_step": 3.0303030303030305e-08,
+            "max_trials": 30,
+            "max_attempts": 40,
+            "restarts": 2
+          },
+          "output": "results"
+        },
+        "case_id": "N06_K032_high_s42",
+        "observed_lower_seed42": 0.02363376421490886,
+        "seconds_seed42": 217.92207090000738,
+        "source_sha256": {
+          "run.py": "94ef0ba4835e56fcb0dd892048009cbf3b4cf23965e67e7032755bb4ac90a7d3",
+          "p0.py": "6262886497f1b6f1072692fd45d39501e5cab486b1c56be1bf6b3aba49b9f427",
+          "separability/__init__.py": "b26b5bef68da9582865783c5c5b7f837c8df3e9d8111ca29eada6c2e3960d78c",
+          "separability/certification.py": "6e7a5aa555b0db940578c8d4f895ed2a00a0ba69cb1ad8eac7f0bb404ae14d4a",
+          "separability/ensemble.py": "ba5341e71afc92942b9d8583cc18c1bb9018d5bbf4ac6b5c3d4b478a0e0b9e5f",
+          "separability/intervals.py": "400ab6e153035438094a4666f21b3a237d0984c55cb19e49d15995ee875598fe",
+          "separability/metrics.py": "2e01d104ce8e885842294074d875dc4594517cdb691f41b768e8b89145b1012d",
+          "separability/optimization.py": "b09e7d262b43f2439d12fd4f3258a91f09baf9e4e8a3b1c675049a097aa1f6b0",
+          "separability/records.py": "2fc14ae259129219d2a6f61e3c50dd6a44584598403291d891fd7b19e762543e",
+          "separability/states/__init__.py": "3311dbe415231068aca699a826b43081e117cca442d8b547e94b5addd46d43cd",
+          "separability/states/_common.py": "a221d26a83c3115a29afb7e4051e5af74951d6b18bfab622b1e59879048a77c1",
+          "separability/states/cluster.py": "e725b225935cec0188dfd502eef7001a0d27e26cf4b62c4ec3f66178a331a778",
+          "separability/states/dicke.py": "b32ab4126bd568d5cba81144681036a1d2c4272309898d597d12fd89790e8f4f",
+          "separability/states/ghz.py": "17624830df4320f3fae59bcf99de4cffc0bd7d65d375901de1e65ec713f00cd4",
+          "separability/states/w.py": "58ad8562c2b25547689d90140d9e3cc01b9bd50ae0393a5368f5ba4f318e11fd",
+          "separability/structures.py": "09302441f0792bbc6e4e08712824826621927f8831aad7dce94dde54bf8ae437",
+          "separability/symmetry.py": "cce1136dd1222f16c34ba92b4ea551f437cadb99bf0dd2ad88086b300ae2785f",
+          "separability/workflow.py": "2c1e2bdbb1c22285d2e65bfe758c18f4a860a683e2f3ff4094e82a19a235ca50"
+        },
+        "note": "Only config is passed to run_experiment; observed lower and source record are provenance, never optimizer inputs."
+      },
+      "economy": {
+        "config": {
+          "mode": "search",
+          "seed": 42,
+          "model": {
+            "n": 6,
+            "state": "W",
+            "structure": "FSEP",
+            "k": 32,
+            "symmetry": "orbit"
+          },
+          "trial": {
+            "p_test": "ppt"
+          },
+          "fit": {
+            "phases": [
+              [
+                0.03,
+                1000
+              ],
+              [
+                0.003,
+                1000
+              ],
+              [
+                0.0003,
+                500
+              ]
+            ],
+            "lbfgs_steps": 1200,
+            "residual_goal": 1e-09,
+            "adam_epsilon": 1e-14,
+            "cosine_decay": true,
+            "chunk_size": 50,
+            "lbfgs_scale": 1000000.0
+          },
+          "search": {
+            "step": 0.0030303030303030307,
+            "min_step": 3.0303030303030305e-08,
+            "max_trials": 30,
+            "max_attempts": 40,
+            "restarts": 2
+          },
+          "output": "results"
+        },
+        "case_id": "N06_K032_high_s42",
+        "observed_lower_seed42": 0.02363376421490886,
+        "seconds_seed42": 217.92207090000738,
+        "source_sha256": {
+          "run.py": "94ef0ba4835e56fcb0dd892048009cbf3b4cf23965e67e7032755bb4ac90a7d3",
+          "p0.py": "6262886497f1b6f1072692fd45d39501e5cab486b1c56be1bf6b3aba49b9f427",
+          "separability/__init__.py": "b26b5bef68da9582865783c5c5b7f837c8df3e9d8111ca29eada6c2e3960d78c",
+          "separability/certification.py": "6e7a5aa555b0db940578c8d4f895ed2a00a0ba69cb1ad8eac7f0bb404ae14d4a",
+          "separability/ensemble.py": "ba5341e71afc92942b9d8583cc18c1bb9018d5bbf4ac6b5c3d4b478a0e0b9e5f",
+          "separability/intervals.py": "400ab6e153035438094a4666f21b3a237d0984c55cb19e49d15995ee875598fe",
+          "separability/metrics.py": "2e01d104ce8e885842294074d875dc4594517cdb691f41b768e8b89145b1012d",
+          "separability/optimization.py": "b09e7d262b43f2439d12fd4f3258a91f09baf9e4e8a3b1c675049a097aa1f6b0",
+          "separability/records.py": "2fc14ae259129219d2a6f61e3c50dd6a44584598403291d891fd7b19e762543e",
+          "separability/states/__init__.py": "3311dbe415231068aca699a826b43081e117cca442d8b547e94b5addd46d43cd",
+          "separability/states/_common.py": "a221d26a83c3115a29afb7e4051e5af74951d6b18bfab622b1e59879048a77c1",
+          "separability/states/cluster.py": "e725b225935cec0188dfd502eef7001a0d27e26cf4b62c4ec3f66178a331a778",
+          "separability/states/dicke.py": "b32ab4126bd568d5cba81144681036a1d2c4272309898d597d12fd89790e8f4f",
+          "separability/states/ghz.py": "17624830df4320f3fae59bcf99de4cffc0bd7d65d375901de1e65ec713f00cd4",
+          "separability/states/w.py": "58ad8562c2b25547689d90140d9e3cc01b9bd50ae0393a5368f5ba4f318e11fd",
+          "separability/structures.py": "09302441f0792bbc6e4e08712824826621927f8831aad7dce94dde54bf8ae437",
+          "separability/symmetry.py": "cce1136dd1222f16c34ba92b4ea551f437cadb99bf0dd2ad88086b300ae2785f",
+          "separability/workflow.py": "2c1e2bdbb1c22285d2e65bfe758c18f4a860a683e2f3ff4094e82a19a235ca50"
+        },
+        "note": "Only config is passed to run_experiment; observed lower and source record are provenance, never optimizer inputs."
+      },
+      "quality_seed_check": {
+        "independent_seeds": [
+          42,
+          43,
+          44
+        ],
+        "lower_min": 0.02363373816363214,
+        "lower_median": 0.02363376421490886,
+        "lower_max": 0.023633881260037508,
+        "seconds_median": 217.14444400003413
+      }
+    },
+    "7": {
+      "quality": {
+        "config": {
+          "mode": "search",
+          "seed": 42,
+          "model": {
+            "n": 7,
+            "state": "W",
+            "structure": "FSEP",
+            "k": 16,
+            "symmetry": "orbit"
+          },
+          "trial": {
+            "p_test": "ppt"
+          },
+          "fit": {
+            "phases": [
+              [
+                0.03,
+                300
+              ],
+              [
+                0.003,
+                300
+              ],
+              [
+                0.0003,
+                150
+              ]
+            ],
+            "lbfgs_steps": 600,
+            "residual_goal": 1e-09,
+            "adam_epsilon": 1e-14,
+            "cosine_decay": true,
+            "chunk_size": 50,
+            "lbfgs_scale": 1000000.0
+          },
+          "search": {
+            "step": 0.0015541567911738607,
+            "min_step": 1.5541567911738608e-07,
+            "max_trials": 30,
+            "max_attempts": 40,
+            "restarts": 2
+          },
+          "output": "results"
+        },
+        "case_id": "N07_K016_resolution_fine_s42",
+        "observed_lower_seed42": 0.011791605541164053,
+        "seconds_seed42": 90.24976480001351,
+        "source_sha256": {
+          "run.py": "94ef0ba4835e56fcb0dd892048009cbf3b4cf23965e67e7032755bb4ac90a7d3",
+          "p0.py": "6262886497f1b6f1072692fd45d39501e5cab486b1c56be1bf6b3aba49b9f427",
+          "separability/__init__.py": "b26b5bef68da9582865783c5c5b7f837c8df3e9d8111ca29eada6c2e3960d78c",
+          "separability/certification.py": "6e7a5aa555b0db940578c8d4f895ed2a00a0ba69cb1ad8eac7f0bb404ae14d4a",
+          "separability/ensemble.py": "ba5341e71afc92942b9d8583cc18c1bb9018d5bbf4ac6b5c3d4b478a0e0b9e5f",
+          "separability/intervals.py": "400ab6e153035438094a4666f21b3a237d0984c55cb19e49d15995ee875598fe",
+          "separability/metrics.py": "2e01d104ce8e885842294074d875dc4594517cdb691f41b768e8b89145b1012d",
+          "separability/optimization.py": "b09e7d262b43f2439d12fd4f3258a91f09baf9e4e8a3b1c675049a097aa1f6b0",
+          "separability/records.py": "2fc14ae259129219d2a6f61e3c50dd6a44584598403291d891fd7b19e762543e",
+          "separability/states/__init__.py": "3311dbe415231068aca699a826b43081e117cca442d8b547e94b5addd46d43cd",
+          "separability/states/_common.py": "a221d26a83c3115a29afb7e4051e5af74951d6b18bfab622b1e59879048a77c1",
+          "separability/states/cluster.py": "e725b225935cec0188dfd502eef7001a0d27e26cf4b62c4ec3f66178a331a778",
+          "separability/states/dicke.py": "b32ab4126bd568d5cba81144681036a1d2c4272309898d597d12fd89790e8f4f",
+          "separability/states/ghz.py": "17624830df4320f3fae59bcf99de4cffc0bd7d65d375901de1e65ec713f00cd4",
+          "separability/states/w.py": "58ad8562c2b25547689d90140d9e3cc01b9bd50ae0393a5368f5ba4f318e11fd",
+          "separability/structures.py": "09302441f0792bbc6e4e08712824826621927f8831aad7dce94dde54bf8ae437",
+          "separability/symmetry.py": "cce1136dd1222f16c34ba92b4ea551f437cadb99bf0dd2ad88086b300ae2785f",
+          "separability/workflow.py": "2c1e2bdbb1c22285d2e65bfe758c18f4a860a683e2f3ff4094e82a19a235ca50"
+        },
+        "note": "Only config is passed to run_experiment; observed lower and source record are provenance, never optimizer inputs."
+      },
+      "economy": {
+        "config": {
+          "mode": "search",
+          "seed": 42,
+          "model": {
+            "n": 7,
+            "state": "W",
+            "structure": "FSEP",
+            "k": 16,
+            "symmetry": "orbit"
+          },
+          "trial": {
+            "p_test": "ppt"
+          },
+          "fit": {
+            "phases": [
+              [
+                0.03,
+                300
+              ],
+              [
+                0.003,
+                300
+              ],
+              [
+                0.0003,
+                150
+              ]
+            ],
+            "lbfgs_steps": 600,
+            "residual_goal": 1e-09,
+            "adam_epsilon": 1e-14,
+            "cosine_decay": true,
+            "chunk_size": 50,
+            "lbfgs_scale": 1000000.0
+          },
+          "search": {
+            "step": 0.0015541567911738607,
+            "min_step": 1.5541567911738608e-07,
+            "max_trials": 30,
+            "max_attempts": 40,
+            "restarts": 2
+          },
+          "output": "results"
+        },
+        "case_id": "N07_K016_resolution_fine_s42",
+        "observed_lower_seed42": 0.011791605541164053,
+        "seconds_seed42": 90.24976480001351,
+        "source_sha256": {
+          "run.py": "94ef0ba4835e56fcb0dd892048009cbf3b4cf23965e67e7032755bb4ac90a7d3",
+          "p0.py": "6262886497f1b6f1072692fd45d39501e5cab486b1c56be1bf6b3aba49b9f427",
+          "separability/__init__.py": "b26b5bef68da9582865783c5c5b7f837c8df3e9d8111ca29eada6c2e3960d78c",
+          "separability/certification.py": "6e7a5aa555b0db940578c8d4f895ed2a00a0ba69cb1ad8eac7f0bb404ae14d4a",
+          "separability/ensemble.py": "ba5341e71afc92942b9d8583cc18c1bb9018d5bbf4ac6b5c3d4b478a0e0b9e5f",
+          "separability/intervals.py": "400ab6e153035438094a4666f21b3a237d0984c55cb19e49d15995ee875598fe",
+          "separability/metrics.py": "2e01d104ce8e885842294074d875dc4594517cdb691f41b768e8b89145b1012d",
+          "separability/optimization.py": "b09e7d262b43f2439d12fd4f3258a91f09baf9e4e8a3b1c675049a097aa1f6b0",
+          "separability/records.py": "2fc14ae259129219d2a6f61e3c50dd6a44584598403291d891fd7b19e762543e",
+          "separability/states/__init__.py": "3311dbe415231068aca699a826b43081e117cca442d8b547e94b5addd46d43cd",
+          "separability/states/_common.py": "a221d26a83c3115a29afb7e4051e5af74951d6b18bfab622b1e59879048a77c1",
+          "separability/states/cluster.py": "e725b225935cec0188dfd502eef7001a0d27e26cf4b62c4ec3f66178a331a778",
+          "separability/states/dicke.py": "b32ab4126bd568d5cba81144681036a1d2c4272309898d597d12fd89790e8f4f",
+          "separability/states/ghz.py": "17624830df4320f3fae59bcf99de4cffc0bd7d65d375901de1e65ec713f00cd4",
+          "separability/states/w.py": "58ad8562c2b25547689d90140d9e3cc01b9bd50ae0393a5368f5ba4f318e11fd",
+          "separability/structures.py": "09302441f0792bbc6e4e08712824826621927f8831aad7dce94dde54bf8ae437",
+          "separability/symmetry.py": "cce1136dd1222f16c34ba92b4ea551f437cadb99bf0dd2ad88086b300ae2785f",
+          "separability/workflow.py": "2c1e2bdbb1c22285d2e65bfe758c18f4a860a683e2f3ff4094e82a19a235ca50"
+        },
+        "note": "Only config is passed to run_experiment; observed lower and source record are provenance, never optimizer inputs."
+      },
+      "quality_seed_check": {
+        "independent_seeds": [
+          42,
+          43,
+          44
+        ],
+        "lower_min": 0.011788446661428314,
+        "lower_median": 0.011791591724990632,
+        "lower_max": 0.011791605541164053,
+        "seconds_median": 74.93787159997737
+      }
+    },
+    "8": {
+      "quality": {
+        "config": {
+          "mode": "search",
+          "seed": 42,
+          "model": {
+            "n": 8,
+            "state": "W",
+            "structure": "FSEP",
+            "k": 32,
+            "symmetry": "orbit"
+          },
+          "trial": {
+            "p_test": "ppt"
+          },
+          "fit": {
+            "phases": [
+              [
+                0.03,
+                1000
+              ],
+              [
+                0.003,
+                1000
+              ],
+              [
+                0.0003,
+                500
+              ]
+            ],
+            "lbfgs_steps": 1200,
+            "residual_goal": 1e-09,
+            "adam_epsilon": 1e-14,
+            "cosine_decay": true,
+            "chunk_size": 50,
+            "lbfgs_scale": 1000000.0
+          },
+          "search": {
+            "step": 0.0007751937984496124,
+            "min_step": 7.751937984496125e-09,
+            "max_trials": 30,
+            "max_attempts": 40,
+            "restarts": 2
+          },
+          "output": "results"
+        },
+        "case_id": "N08_K032_high_s42",
+        "observed_lower_seed42": 0.005868202713239452,
+        "seconds_seed42": 664.6526396000118,
+        "source_sha256": {
+          "run.py": "94ef0ba4835e56fcb0dd892048009cbf3b4cf23965e67e7032755bb4ac90a7d3",
+          "p0.py": "6262886497f1b6f1072692fd45d39501e5cab486b1c56be1bf6b3aba49b9f427",
+          "separability/__init__.py": "b26b5bef68da9582865783c5c5b7f837c8df3e9d8111ca29eada6c2e3960d78c",
+          "separability/certification.py": "6e7a5aa555b0db940578c8d4f895ed2a00a0ba69cb1ad8eac7f0bb404ae14d4a",
+          "separability/ensemble.py": "ba5341e71afc92942b9d8583cc18c1bb9018d5bbf4ac6b5c3d4b478a0e0b9e5f",
+          "separability/intervals.py": "400ab6e153035438094a4666f21b3a237d0984c55cb19e49d15995ee875598fe",
+          "separability/metrics.py": "2e01d104ce8e885842294074d875dc4594517cdb691f41b768e8b89145b1012d",
+          "separability/optimization.py": "b09e7d262b43f2439d12fd4f3258a91f09baf9e4e8a3b1c675049a097aa1f6b0",
+          "separability/records.py": "2fc14ae259129219d2a6f61e3c50dd6a44584598403291d891fd7b19e762543e",
+          "separability/states/__init__.py": "3311dbe415231068aca699a826b43081e117cca442d8b547e94b5addd46d43cd",
+          "separability/states/_common.py": "a221d26a83c3115a29afb7e4051e5af74951d6b18bfab622b1e59879048a77c1",
+          "separability/states/cluster.py": "e725b225935cec0188dfd502eef7001a0d27e26cf4b62c4ec3f66178a331a778",
+          "separability/states/dicke.py": "b32ab4126bd568d5cba81144681036a1d2c4272309898d597d12fd89790e8f4f",
+          "separability/states/ghz.py": "17624830df4320f3fae59bcf99de4cffc0bd7d65d375901de1e65ec713f00cd4",
+          "separability/states/w.py": "58ad8562c2b25547689d90140d9e3cc01b9bd50ae0393a5368f5ba4f318e11fd",
+          "separability/structures.py": "09302441f0792bbc6e4e08712824826621927f8831aad7dce94dde54bf8ae437",
+          "separability/symmetry.py": "cce1136dd1222f16c34ba92b4ea551f437cadb99bf0dd2ad88086b300ae2785f",
+          "separability/workflow.py": "2c1e2bdbb1c22285d2e65bfe758c18f4a860a683e2f3ff4094e82a19a235ca50"
+        },
+        "note": "Only config is passed to run_experiment; observed lower and source record are provenance, never optimizer inputs."
+      },
+      "economy": {
+        "config": {
+          "mode": "search",
+          "seed": 42,
+          "model": {
+            "n": 8,
+            "state": "W",
+            "structure": "FSEP",
+            "k": 32,
+            "symmetry": "orbit"
+          },
+          "trial": {
+            "p_test": "ppt"
+          },
+          "fit": {
+            "phases": [
+              [
+                0.03,
+                1000
+              ],
+              [
+                0.003,
+                1000
+              ],
+              [
+                0.0003,
+                500
+              ]
+            ],
+            "lbfgs_steps": 1200,
+            "residual_goal": 1e-09,
+            "adam_epsilon": 1e-14,
+            "cosine_decay": true,
+            "chunk_size": 50,
+            "lbfgs_scale": 1000000.0
+          },
+          "search": {
+            "step": 0.0007751937984496124,
+            "min_step": 7.751937984496125e-09,
+            "max_trials": 30,
+            "max_attempts": 40,
+            "restarts": 2
+          },
+          "output": "results"
+        },
+        "case_id": "N08_K032_high_s42",
+        "observed_lower_seed42": 0.005868202713239452,
+        "seconds_seed42": 664.6526396000118,
+        "source_sha256": {
+          "run.py": "94ef0ba4835e56fcb0dd892048009cbf3b4cf23965e67e7032755bb4ac90a7d3",
+          "p0.py": "6262886497f1b6f1072692fd45d39501e5cab486b1c56be1bf6b3aba49b9f427",
+          "separability/__init__.py": "b26b5bef68da9582865783c5c5b7f837c8df3e9d8111ca29eada6c2e3960d78c",
+          "separability/certification.py": "6e7a5aa555b0db940578c8d4f895ed2a00a0ba69cb1ad8eac7f0bb404ae14d4a",
+          "separability/ensemble.py": "ba5341e71afc92942b9d8583cc18c1bb9018d5bbf4ac6b5c3d4b478a0e0b9e5f",
+          "separability/intervals.py": "400ab6e153035438094a4666f21b3a237d0984c55cb19e49d15995ee875598fe",
+          "separability/metrics.py": "2e01d104ce8e885842294074d875dc4594517cdb691f41b768e8b89145b1012d",
+          "separability/optimization.py": "b09e7d262b43f2439d12fd4f3258a91f09baf9e4e8a3b1c675049a097aa1f6b0",
+          "separability/records.py": "2fc14ae259129219d2a6f61e3c50dd6a44584598403291d891fd7b19e762543e",
+          "separability/states/__init__.py": "3311dbe415231068aca699a826b43081e117cca442d8b547e94b5addd46d43cd",
+          "separability/states/_common.py": "a221d26a83c3115a29afb7e4051e5af74951d6b18bfab622b1e59879048a77c1",
+          "separability/states/cluster.py": "e725b225935cec0188dfd502eef7001a0d27e26cf4b62c4ec3f66178a331a778",
+          "separability/states/dicke.py": "b32ab4126bd568d5cba81144681036a1d2c4272309898d597d12fd89790e8f4f",
+          "separability/states/ghz.py": "17624830df4320f3fae59bcf99de4cffc0bd7d65d375901de1e65ec713f00cd4",
+          "separability/states/w.py": "58ad8562c2b25547689d90140d9e3cc01b9bd50ae0393a5368f5ba4f318e11fd",
+          "separability/structures.py": "09302441f0792bbc6e4e08712824826621927f8831aad7dce94dde54bf8ae437",
+          "separability/symmetry.py": "cce1136dd1222f16c34ba92b4ea551f437cadb99bf0dd2ad88086b300ae2785f",
+          "separability/workflow.py": "2c1e2bdbb1c22285d2e65bfe758c18f4a860a683e2f3ff4094e82a19a235ca50"
+        },
+        "note": "Only config is passed to run_experiment; observed lower and source record are provenance, never optimizer inputs."
+      },
+      "quality_seed_check": {
+        "independent_seeds": [
+          42,
+          43,
+          44
+        ],
+        "lower_min": 0.005868202713239452,
+        "lower_median": 0.005868579340192956,
+        "lower_max": 0.005869545303389252,
+        "seconds_median": 677.0824532999541
+      }
+    },
+    "9": {
+      "quality": {
+        "config": {
+          "mode": "search",
+          "seed": 42,
+          "model": {
+            "n": 9,
+            "state": "W",
+            "structure": "FSEP",
+            "k": 32,
+            "symmetry": "orbit"
+          },
+          "trial": {
+            "p_test": "ppt"
+          },
+          "fit": {
+            "phases": [
+              [
+                0.03,
+                1000
+              ],
+              [
+                0.003,
+                1000
+              ],
+              [
+                0.0003,
+                500
+              ]
+            ],
+            "lbfgs_steps": 1200,
+            "residual_goal": 1e-09,
+            "adam_epsilon": 1e-14,
+            "cosine_decay": true,
+            "chunk_size": 50,
+            "lbfgs_scale": 1000000.0
+          },
+          "search": {
+            "step": 0.00039151992057368716,
+            "min_step": 3.915199205736872e-09,
+            "max_trials": 30,
+            "max_attempts": 40,
+            "restarts": 2
+          },
+          "output": "results"
+        },
+        "case_id": "N09_K032_high_s42",
+        "observed_lower_seed42": 0.002919326688513258,
+        "seconds_seed42": 1119.580946800008,
+        "source_sha256": {
+          "run.py": "94ef0ba4835e56fcb0dd892048009cbf3b4cf23965e67e7032755bb4ac90a7d3",
+          "p0.py": "6262886497f1b6f1072692fd45d39501e5cab486b1c56be1bf6b3aba49b9f427",
+          "separability/__init__.py": "b26b5bef68da9582865783c5c5b7f837c8df3e9d8111ca29eada6c2e3960d78c",
+          "separability/certification.py": "6e7a5aa555b0db940578c8d4f895ed2a00a0ba69cb1ad8eac7f0bb404ae14d4a",
+          "separability/ensemble.py": "ba5341e71afc92942b9d8583cc18c1bb9018d5bbf4ac6b5c3d4b478a0e0b9e5f",
+          "separability/intervals.py": "400ab6e153035438094a4666f21b3a237d0984c55cb19e49d15995ee875598fe",
+          "separability/metrics.py": "2e01d104ce8e885842294074d875dc4594517cdb691f41b768e8b89145b1012d",
+          "separability/optimization.py": "b09e7d262b43f2439d12fd4f3258a91f09baf9e4e8a3b1c675049a097aa1f6b0",
+          "separability/records.py": "2fc14ae259129219d2a6f61e3c50dd6a44584598403291d891fd7b19e762543e",
+          "separability/states/__init__.py": "3311dbe415231068aca699a826b43081e117cca442d8b547e94b5addd46d43cd",
+          "separability/states/_common.py": "a221d26a83c3115a29afb7e4051e5af74951d6b18bfab622b1e59879048a77c1",
+          "separability/states/cluster.py": "e725b225935cec0188dfd502eef7001a0d27e26cf4b62c4ec3f66178a331a778",
+          "separability/states/dicke.py": "b32ab4126bd568d5cba81144681036a1d2c4272309898d597d12fd89790e8f4f",
+          "separability/states/ghz.py": "17624830df4320f3fae59bcf99de4cffc0bd7d65d375901de1e65ec713f00cd4",
+          "separability/states/w.py": "58ad8562c2b25547689d90140d9e3cc01b9bd50ae0393a5368f5ba4f318e11fd",
+          "separability/structures.py": "09302441f0792bbc6e4e08712824826621927f8831aad7dce94dde54bf8ae437",
+          "separability/symmetry.py": "cce1136dd1222f16c34ba92b4ea551f437cadb99bf0dd2ad88086b300ae2785f",
+          "separability/workflow.py": "2c1e2bdbb1c22285d2e65bfe758c18f4a860a683e2f3ff4094e82a19a235ca50"
+        },
+        "note": "Only config is passed to run_experiment; observed lower and source record are provenance, never optimizer inputs."
+      },
+      "economy": {
+        "config": {
+          "mode": "search",
+          "seed": 42,
+          "model": {
+            "n": 9,
+            "state": "W",
+            "structure": "FSEP",
+            "k": 32,
+            "symmetry": "orbit"
+          },
+          "trial": {
+            "p_test": "ppt"
+          },
+          "fit": {
+            "phases": [
+              [
+                0.03,
+                1000
+              ],
+              [
+                0.003,
+                1000
+              ],
+              [
+                0.0003,
+                500
+              ]
+            ],
+            "lbfgs_steps": 1200,
+            "residual_goal": 1e-09,
+            "adam_epsilon": 1e-14,
+            "cosine_decay": true,
+            "chunk_size": 50,
+            "lbfgs_scale": 1000000.0
+          },
+          "search": {
+            "step": 0.00039151992057368716,
+            "min_step": 3.915199205736872e-09,
+            "max_trials": 30,
+            "max_attempts": 40,
+            "restarts": 2
+          },
+          "output": "results"
+        },
+        "case_id": "N09_K032_high_s42",
+        "observed_lower_seed42": 0.002919326688513258,
+        "seconds_seed42": 1119.580946800008,
+        "source_sha256": {
+          "run.py": "94ef0ba4835e56fcb0dd892048009cbf3b4cf23965e67e7032755bb4ac90a7d3",
+          "p0.py": "6262886497f1b6f1072692fd45d39501e5cab486b1c56be1bf6b3aba49b9f427",
+          "separability/__init__.py": "b26b5bef68da9582865783c5c5b7f837c8df3e9d8111ca29eada6c2e3960d78c",
+          "separability/certification.py": "6e7a5aa555b0db940578c8d4f895ed2a00a0ba69cb1ad8eac7f0bb404ae14d4a",
+          "separability/ensemble.py": "ba5341e71afc92942b9d8583cc18c1bb9018d5bbf4ac6b5c3d4b478a0e0b9e5f",
+          "separability/intervals.py": "400ab6e153035438094a4666f21b3a237d0984c55cb19e49d15995ee875598fe",
+          "separability/metrics.py": "2e01d104ce8e885842294074d875dc4594517cdb691f41b768e8b89145b1012d",
+          "separability/optimization.py": "b09e7d262b43f2439d12fd4f3258a91f09baf9e4e8a3b1c675049a097aa1f6b0",
+          "separability/records.py": "2fc14ae259129219d2a6f61e3c50dd6a44584598403291d891fd7b19e762543e",
+          "separability/states/__init__.py": "3311dbe415231068aca699a826b43081e117cca442d8b547e94b5addd46d43cd",
+          "separability/states/_common.py": "a221d26a83c3115a29afb7e4051e5af74951d6b18bfab622b1e59879048a77c1",
+          "separability/states/cluster.py": "e725b225935cec0188dfd502eef7001a0d27e26cf4b62c4ec3f66178a331a778",
+          "separability/states/dicke.py": "b32ab4126bd568d5cba81144681036a1d2c4272309898d597d12fd89790e8f4f",
+          "separability/states/ghz.py": "17624830df4320f3fae59bcf99de4cffc0bd7d65d375901de1e65ec713f00cd4",
+          "separability/states/w.py": "58ad8562c2b25547689d90140d9e3cc01b9bd50ae0393a5368f5ba4f318e11fd",
+          "separability/structures.py": "09302441f0792bbc6e4e08712824826621927f8831aad7dce94dde54bf8ae437",
+          "separability/symmetry.py": "cce1136dd1222f16c34ba92b4ea551f437cadb99bf0dd2ad88086b300ae2785f",
+          "separability/workflow.py": "2c1e2bdbb1c22285d2e65bfe758c18f4a860a683e2f3ff4094e82a19a235ca50"
+        },
+        "note": "Only config is passed to run_experiment; observed lower and source record are provenance, never optimizer inputs."
+      },
+      "quality_seed_check": {
+        "independent_seeds": [
+          42,
+          43,
+          44
+        ],
+        "lower_min": 0.0029187800678264044,
+        "lower_median": 0.0029193126378553396,
+        "lower_max": 0.002919326688513258,
+        "seconds_median": 1119.580946800008
+      }
+    },
+    "10": {
+      "quality": {
+        "config": {
+          "mode": "search",
+          "seed": 42,
+          "model": {
+            "n": 10,
+            "state": "W",
+            "structure": "FSEP",
+            "k": 32,
+            "symmetry": "orbit"
+          },
+          "trial": {
+            "p_test": "ppt"
+          },
+          "fit": {
+            "phases": [
+              [
+                0.03,
+                1000
+              ],
+              [
+                0.003,
+                1000
+              ],
+              [
+                0.0003,
+                500
+              ]
+            ],
+            "lbfgs_steps": 1200,
+            "residual_goal": 1e-09,
+            "adam_epsilon": 1e-14,
+            "cosine_decay": true,
+            "chunk_size": 50,
+            "lbfgs_scale": 1000000.0
+          },
+          "search": {
+            "step": 0.0001949317738791423,
+            "min_step": 1.949317738791423e-09,
+            "max_trials": 30,
+            "max_attempts": 40,
+            "restarts": 2
+          },
+          "output": "results"
+        },
+        "case_id": "N10_K032_capacity_high_s42",
+        "observed_lower_seed42": 0.0014527843877844063,
+        "seconds_seed42": 1907.4276910999906,
+        "source_sha256": {
+          "run.py": "94ef0ba4835e56fcb0dd892048009cbf3b4cf23965e67e7032755bb4ac90a7d3",
+          "p0.py": "6262886497f1b6f1072692fd45d39501e5cab486b1c56be1bf6b3aba49b9f427",
+          "separability/__init__.py": "b26b5bef68da9582865783c5c5b7f837c8df3e9d8111ca29eada6c2e3960d78c",
+          "separability/certification.py": "6e7a5aa555b0db940578c8d4f895ed2a00a0ba69cb1ad8eac7f0bb404ae14d4a",
+          "separability/ensemble.py": "ba5341e71afc92942b9d8583cc18c1bb9018d5bbf4ac6b5c3d4b478a0e0b9e5f",
+          "separability/intervals.py": "400ab6e153035438094a4666f21b3a237d0984c55cb19e49d15995ee875598fe",
+          "separability/metrics.py": "2e01d104ce8e885842294074d875dc4594517cdb691f41b768e8b89145b1012d",
+          "separability/optimization.py": "b09e7d262b43f2439d12fd4f3258a91f09baf9e4e8a3b1c675049a097aa1f6b0",
+          "separability/records.py": "2fc14ae259129219d2a6f61e3c50dd6a44584598403291d891fd7b19e762543e",
+          "separability/states/__init__.py": "3311dbe415231068aca699a826b43081e117cca442d8b547e94b5addd46d43cd",
+          "separability/states/_common.py": "a221d26a83c3115a29afb7e4051e5af74951d6b18bfab622b1e59879048a77c1",
+          "separability/states/cluster.py": "e725b225935cec0188dfd502eef7001a0d27e26cf4b62c4ec3f66178a331a778",
+          "separability/states/dicke.py": "b32ab4126bd568d5cba81144681036a1d2c4272309898d597d12fd89790e8f4f",
+          "separability/states/ghz.py": "17624830df4320f3fae59bcf99de4cffc0bd7d65d375901de1e65ec713f00cd4",
+          "separability/states/w.py": "58ad8562c2b25547689d90140d9e3cc01b9bd50ae0393a5368f5ba4f318e11fd",
+          "separability/structures.py": "09302441f0792bbc6e4e08712824826621927f8831aad7dce94dde54bf8ae437",
+          "separability/symmetry.py": "cce1136dd1222f16c34ba92b4ea551f437cadb99bf0dd2ad88086b300ae2785f",
+          "separability/workflow.py": "2c1e2bdbb1c22285d2e65bfe758c18f4a860a683e2f3ff4094e82a19a235ca50"
+        },
+        "note": "Only config is passed to run_experiment; observed lower and source record are provenance, never optimizer inputs."
+      },
+      "economy": {
+        "config": {
+          "mode": "search",
+          "seed": 42,
+          "model": {
+            "n": 10,
+            "state": "W",
+            "structure": "FSEP",
+            "k": 32,
+            "symmetry": "orbit"
+          },
+          "trial": {
+            "p_test": "ppt"
+          },
+          "fit": {
+            "phases": [
+              [
+                0.03,
+                1000
+              ],
+              [
+                0.003,
+                1000
+              ],
+              [
+                0.0003,
+                500
+              ]
+            ],
+            "lbfgs_steps": 1200,
+            "residual_goal": 1e-09,
+            "adam_epsilon": 1e-14,
+            "cosine_decay": true,
+            "chunk_size": 50,
+            "lbfgs_scale": 1000000.0
+          },
+          "search": {
+            "step": 0.0001949317738791423,
+            "min_step": 1.949317738791423e-09,
+            "max_trials": 30,
+            "max_attempts": 40,
+            "restarts": 2
+          },
+          "output": "results"
+        },
+        "case_id": "N10_K032_capacity_high_s42",
+        "observed_lower_seed42": 0.0014527843877844063,
+        "seconds_seed42": 1907.4276910999906,
+        "source_sha256": {
+          "run.py": "94ef0ba4835e56fcb0dd892048009cbf3b4cf23965e67e7032755bb4ac90a7d3",
+          "p0.py": "6262886497f1b6f1072692fd45d39501e5cab486b1c56be1bf6b3aba49b9f427",
+          "separability/__init__.py": "b26b5bef68da9582865783c5c5b7f837c8df3e9d8111ca29eada6c2e3960d78c",
+          "separability/certification.py": "6e7a5aa555b0db940578c8d4f895ed2a00a0ba69cb1ad8eac7f0bb404ae14d4a",
+          "separability/ensemble.py": "ba5341e71afc92942b9d8583cc18c1bb9018d5bbf4ac6b5c3d4b478a0e0b9e5f",
+          "separability/intervals.py": "400ab6e153035438094a4666f21b3a237d0984c55cb19e49d15995ee875598fe",
+          "separability/metrics.py": "2e01d104ce8e885842294074d875dc4594517cdb691f41b768e8b89145b1012d",
+          "separability/optimization.py": "b09e7d262b43f2439d12fd4f3258a91f09baf9e4e8a3b1c675049a097aa1f6b0",
+          "separability/records.py": "2fc14ae259129219d2a6f61e3c50dd6a44584598403291d891fd7b19e762543e",
+          "separability/states/__init__.py": "3311dbe415231068aca699a826b43081e117cca442d8b547e94b5addd46d43cd",
+          "separability/states/_common.py": "a221d26a83c3115a29afb7e4051e5af74951d6b18bfab622b1e59879048a77c1",
+          "separability/states/cluster.py": "e725b225935cec0188dfd502eef7001a0d27e26cf4b62c4ec3f66178a331a778",
+          "separability/states/dicke.py": "b32ab4126bd568d5cba81144681036a1d2c4272309898d597d12fd89790e8f4f",
+          "separability/states/ghz.py": "17624830df4320f3fae59bcf99de4cffc0bd7d65d375901de1e65ec713f00cd4",
+          "separability/states/w.py": "58ad8562c2b25547689d90140d9e3cc01b9bd50ae0393a5368f5ba4f318e11fd",
+          "separability/structures.py": "09302441f0792bbc6e4e08712824826621927f8831aad7dce94dde54bf8ae437",
+          "separability/symmetry.py": "cce1136dd1222f16c34ba92b4ea551f437cadb99bf0dd2ad88086b300ae2785f",
+          "separability/workflow.py": "2c1e2bdbb1c22285d2e65bfe758c18f4a860a683e2f3ff4094e82a19a235ca50"
+        },
+        "note": "Only config is passed to run_experiment; observed lower and source record are provenance, never optimizer inputs."
+      },
+      "quality_seed_check": {
+        "independent_seeds": [
+          42,
+          43,
+          44
+        ],
+        "lower_min": 0.001451790898483017,
+        "lower_median": 0.001452528237639588,
+        "lower_max": 0.0014527843877844063,
+        "seconds_median": 1907.4276910999906
+      }
+    }
+  }
+}

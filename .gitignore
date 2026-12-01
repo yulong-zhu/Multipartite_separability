@@ -1,0 +1,9 @@
+.venv/
+.runtime/
+.vscode/
+archive/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+results/
+!results/.gitkeep

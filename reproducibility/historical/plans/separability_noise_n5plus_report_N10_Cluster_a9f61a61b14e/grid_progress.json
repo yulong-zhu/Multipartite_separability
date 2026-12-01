@@ -1,0 +1,30 @@
+[
+  {
+    "case": "K32_L1200_high",
+    "n": 10,
+    "state": "Cluster",
+    "start": 0.9990234375,
+    "seed": 42,
+    "k": 32,
+    "k_actual": 32,
+    "lbfgs_steps": 1200,
+    "precision": "high",
+    "reused_from": "",
+    "error": "",
+    "status": "verified",
+    "visibility_lower_bound": 0.000420595311841576,
+    "noise_threshold_lower": 0.9978248614425527,
+    "noise_threshold_upper": 0.9995794046881584,
+    "threshold_gap": 0.0017545432456057553,
+    "search_seconds": 9273.794441999984,
+    "verification_seconds": 1082.2589210000006,
+    "total_seconds": 10356.330998699996,
+    "rss_peak_mb": 562.65625,
+    "stop_reason": "optimizer attempt budget",
+    "search_json": "C:\\Users\\zhu\\Desktop\\Sep_test_GD\\separability_noise_suite\\my_noise_results\\auto_grid_n5plus_N10_Cluster_a9f61a61b14e\\FSEP_20261022_153250_b6ef8209\\search.json",
+    "fit_attempts": 40,
+    "adam_steps_used": 100000,
+    "lbfgs_steps_used": 48000,
+    "finished_at": "2026-10-22T18:25:27+09:00"
+  }
+]

@@ -1,0 +1,5604 @@
+{
+  "format": "noise_search_v1",
+  "target_path": {
+    "n": 5,
+    "state": "Cluster",
+    "noise": "global_white",
+    "strength": 0.0,
+    "excitations": 2,
+    "alpha": 0.5,
+    "white_floor": 0.0
+  },
+  "structure": {
+    "n": 5,
+    "kind": "FSEP",
+    "value": null,
+    "rule": "convex hull of single-qubit product states",
+    "partitions": [
+      [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ]
+    ]
+  },
+  "master_seed": 42,
+  "noise_start": 0.96875,
+  "start_policy": "explicit user start",
+  "reference_bounds_used": false,
+  "k_requested": 16,
+  "k_actual": 16,
+  "symmetry": true,
+  "settings": {
+    "buffers": null,
+    "restarts": 2,
+    "phases": [
+      [
+        0.03,
+        1000
+      ],
+      [
+        0.003,
+        1000
+      ],
+      [
+        0.0003,
+        500
+      ]
+    ],
+    "lbfgs_steps": 600,
+    "numerical_goal": 1e-09,
+    "max_trials": 30,
+    "max_attempts": 40,
+    "min_step": 1e-06,
+    "precision": "high",
+    "warm_start": true,
+    "use_exclusion": true
+  },
+  "environment": {
+    "python": "3.10.6",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "jax": "0.5.3",
+    "optax": "0.2.8",
+    "numpy": "1.26.3",
+    "x64": true,
+    "devices": [
+      "TFRT_CPU_0"
+    ],
+    "source_sha256": {
+      "noise_search.py": "ba9181923398d1c4e421c885b35920e79653b890fdf4333314170a4727509373",
+      "noise_models.py": "d807b59ac792c0c56421c9d35a3ba01fc61a12b4a9e5fe493dfc765df246f599",
+      "noise_certify.py": "7db90241d38b0b40cd48d9c97a5654db5fd18480393aeaf594ec24304c2306cd",
+      "target_optimizer.py": "490ea5a7a5c0d5d457f5e381dacf5138ab11cfe2697eddb85876ffccbd6fdb98",
+      "structure_models.py": "86ca8b5fd48ac6f7ca13535231b5f31d80c1669ed2015515f7a6f0511ce36331",
+      "structure_spec.py": "b382e31c1a511de099604c78511dd21371a8de95b2563b694acd44695371c2b3",
+      "separability_jax.py": "91f50bc70437b6884810b96d5853f24d06387f0c4cbaaf7cbebc5f00f7660492",
+      "certify.py": "9b4d788517acd4146eea646c5a972bc2c273369f59b76c6a666817b4220e78fc",
+      "certify_structures.py": "5a84fda2807bb65834cd720ea4f370c5966792e70c3e674e91f4723746508d35"
+    }
+  },
+  "run_dir": "C:\\Users\\zhu\\Desktop\\Sep_test_GD\\separability_noise_suite\\my_noise_results\\auto_grid_n5plus_N5_Cluster_86bb0ee9a8a9\\FSEP_20261020_181938_cf81ba57",
+  "history": [
+    {
+      "trial_strength": 0.96875,
+      "buffer": 0.0,
+      "fit_seed": 320815254,
+      "restart": 0,
+      "fit": {
+        "residual_extrapolated_target": 1.850049847439513e-10,
+        "status": "numerical_fit",
+        "seed": 320815254,
+        "initialization": "random factors",
+        "k_requested": 16,
+        "k_actual": 16,
+        "k_effective_seed_weights": 15.39462339576331,
+        "symmetry": true,
+        "adam_steps": 350,
+        "lbfgs_steps": 0,
+        "elapsed_seconds": 0.22739529999671504,
+        "block_jit_compile_seconds": 0.17179209999449085,
+        "history": [
+          {
+            "method": "Adam",
+            "step": 50,
+            "phase": 0,
+            "residual": 0.0015855397871763202
+          },
+          {
+            "method": "Adam",
+            "step": 100,
+            "phase": 0,
+            "residual": 0.00012237967223456675
+          },
+          {
+            "method": "Adam",
+            "step": 150,
+            "phase": 0,
+            "residual": 7.791379690003273e-06
+          },
+          {
+            "method": "Adam",
+            "step": 200,
+            "phase": 0,
+            "residual": 5.955923018137741e-07
+          },
+          {
+            "method": "Adam",
+            "step": 250,
+            "phase": 0,
+            "residual": 4.247051351178936e-08
+          },
+          {
+            "method": "Adam",
+            "step": 300,
+            "phase": 0,
+            "residual": 2.8347552284817376e-09
+          },
+          {
+            "method": "Adam",
+            "step": 350,
+            "phase": 0,
+            "residual": 1.8500498268020008e-10
+          }
+        ]
+      },
+      "checkpoint": "trial000_attempt001.npz",
+      "certificate": {
+        "status": "certified",
+        "target": {
+          "n": 5,
+          "state": "Cluster",
+          "noise": "global_white",
+          "strength": 0.96875,
+          "excitations": 2,
+          "alpha": 0.5,
+          "white_floor": 0.0
+        },
+        "structure": {
+          "n": 5,
+          "kind": "FSEP",
+          "value": null,
+          "rule": "convex hull of single-qubit product states",
+          "partitions": [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ]
+          ]
+        },
+        "trial_strength": 0.96875,
+        "certified_strength": 0.9687500010460517,
+        "certifies_trial_point": false,
+        "certificate_type": "global-white residual shrink to a noisier path point",
+        "buffer": 0.0,
+        "buffer_residual_upper": 1.850079186561701e-10,
+        "original_residual_upper": 1.8500790721054564e-10,
+        "buffer_margin_lower": -3.34736540483739e-08,
+        "pauli_factor_upper": 180.9309260463783,
+        "source_file": "trial000_attempt001.npz",
+        "source_sha256": "36c964b3d02a9ffba49d458974b87225314499cb79e186f5db3cf16e3fcf3c43",
+        "elapsed_seconds": 0.02130330000363756,
+        "arithmetic_assumption": "IEEE-754 binary64 basic operations and sqrt; outward nextafter; no BLAS in interval residual reconstruction",
+        "guarantee": "Membership in the declared structure at certified_strength only; no global optimality claim",
+        "checkpoint": "trial000_attempt001.npz"
+      },
+      "trial": 0
+    },
+    {
+      "trial": 1,
+      "trial_strength": 0.48437500052302584,
+      "exclusion": {
+        "status": "certified_outside",
+        "target": {
+          "n": 5,
+          "state": "Cluster",
+          "noise": "global_white",
+          "strength": 0.48437500052302584,
+          "excitations": 2,
+          "alpha": 0.5,
+          "white_floor": 0.0
+        },
+        "structure_kind": "FSEP",
+        "witness_type": "npt",
+        "numerical_min_pt_eigenvalue": -0.24267578097214243,
+        "witnesses": [
+          {
+            "cut": [
+              0
+            ],
+            "expectation_upper": -0.2426757809721257,
+            "vector_real": [
+              0.17677669529663692,
+              0.1767766952966368,
+              0.17677669529663698,
+              -0.17677669529663692,
+              0.17677669529663695,
+              0.17677669529663695,
+              -0.17677669529663695,
+              0.17677669529663698,
+              -0.17677669529663695,
+              -0.17677669529663695,
+              -0.17677669529663695,
+              0.17677669529663698,
+              0.17677669529663698,
+              0.176776695296637,
+              -0.17677669529663698,
+              0.17677669529663698,
+              -0.17677669529663695,
+              -0.17677669529663695,
+              -0.17677669529663695,
+              0.17677669529663695,
+              -0.17677669529663695,
+              -0.17677669529663695,
+              0.17677669529663695,
+              -0.17677669529663695,
+              -0.17677669529663695,
+              -0.17677669529663695,
+              -0.17677669529663695,
+              0.17677669529663695,
+              0.17677669529663695,
+              0.17677669529663695,
+              -0.17677669529663692,
+              0.17677669529663692
+            ],
+            "vector_imag": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "interpretation": "NPT excludes the named class only; it is not a GME certificate for BSEP"
+      },
+      "status": "certified_outside"
+    },
+    {
+      "trial": 2,
+      "trial_strength": 0.7265625007845388,
+      "exclusion": {
+        "status": "certified_outside",
+        "target": {
+          "n": 5,
+          "state": "Cluster",
+          "noise": "global_white",
+          "strength": 0.7265625007845388,
+          "excitations": 2,
+          "alpha": 0.5,
+          "white_floor": 0.0
+        },
+        "structure_kind": "FSEP",
+        "witness_type": "npt",
+        "numerical_min_pt_eigenvalue": -0.11401367145821376,
+        "witnesses": [
+          {
+            "cut": [
+              0
+            ],
+            "expectation_upper": -0.11401367145820476,
+            "vector_real": [
+              0.17677669529663698,
+              0.17677669529663625,
+              0.17677669529663645,
+              -0.17677669529663667,
+              0.17677669529663667,
+              0.17677669529663667,
+              -0.17677669529663667,
+              0.17677669529663667,
+              -0.176776695296637,
+              -0.17677669529663698,
+              -0.17677669529663698,
+              0.17677669529663698,
+              0.17677669529663698,
+              0.17677669529663698,
+              -0.17677669529663695,
+              0.17677669529663695,
+              -0.17677669529663698,
+              -0.17677669529663698,
+              -0.17677669529663698,
+              0.17677669529663698,
+              -0.17677669529663698,
+              -0.176776695296637,
+              0.17677669529663698,
+              -0.176776695296637,
+              -0.17677669529663698,
+              -0.17677669529663698,
+              -0.17677669529663698,
+              0.17677669529663695,
+              0.17677669529663695,
+              0.17677669529663695,
+              -0.17677669529663698,
+              0.17677669529663692
+            ],
+            "vector_imag": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "interpretation": "NPT excludes the named class only; it is not a GME certificate for BSEP"
+      },
+      "status": "certified_outside"
+    },
+    {
+      "trial": 3,
+      "trial_strength": 0.8476562509152952,
+      "exclusion": {
+        "status": "certified_outside",
+        "target": {
+          "n": 5,
+          "state": "Cluster",
+          "noise": "global_white",
+          "strength": 0.8476562509152952,
+          "excitations": 2,
+          "alpha": 0.5,
+          "white_floor": 0.0
+        },
+        "structure_kind": "FSEP",
+        "witness_type": "npt",
+        "numerical_min_pt_eigenvalue": -0.049682616701249405,
+        "witnesses": [
+          {
+            "cut": [
+              0
+            ],
+            "expectation_upper": -0.04968261670124552,
+            "vector_real": [
+              0.17677669529663678,
+              0.17677669529663614,
+              0.17677669529663664,
+              -0.17677669529663675,
+              0.17677669529663675,
+              0.17677669529663675,
+              -0.17677669529663675,
+              0.17677669529663675,
+              -0.1767766952966369,
+              -0.17677669529663692,
+              -0.1767766952966369,
+              0.17677669529663687,
+              0.17677669529663687,
+              0.17677669529663687,
+              -0.17677669529663692,
+              0.1767766952966369,
+              -0.17677669529663692,
+              -0.17677669529663692,
+              -0.17677669529663692,
+              0.17677669529663687,
+              -0.17677669529663687,
+              -0.17677669529663692,
+              0.17677669529663692,
+              -0.17677669529663692,
+              -0.1767766952966369,
+              -0.1767766952966369,
+              -0.17677669529663692,
+              0.17677669529663687,
+              0.1767766952966369,
+              0.1767766952966369,
+              -0.1767766952966369,
+              0.1767766952966369
+            ],
+            "vector_imag": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "interpretation": "NPT excludes the named class only; it is not a GME certificate for BSEP"
+      },
+      "status": "certified_outside"
+    },
+    {
+      "trial_strength": 0.9586682388640801,
+      "buffer": 0.0,
+      "fit_seed": 2007857610,
+      "restart": 0,
+      "fit": {
+        "residual_extrapolated_target": 7.690884240373144e-10,
+        "status": "numerical_fit",
+        "seed": 2007857610,
+        "initialization": "warm start",
+        "k_requested": 16,
+        "k_actual": 16,
+        "k_effective_seed_weights": 15.178289327834895,
+        "symmetry": true,
+        "adam_steps": 300,
+        "lbfgs_steps": 0,
+        "elapsed_seconds": 0.009339600001112558,
+        "block_jit_compile_seconds": 0.0,
+        "history": [
+          {
+            "method": "Adam",
+            "step": 50,
+            "phase": 0,
+            "residual": 0.0004375078297106525
+          },
+          {
+            "method": "Adam",
+            "step": 100,
+            "phase": 0,
+            "residual": 3.3051778505724044e-05
+          },
+          {
+            "method": "Adam",
+            "step": 150,
+            "phase": 0,
+            "residual": 2.3619945238353063e-06
+          },
+          {
+            "method": "Adam",
+            "step": 200,
+            "phase": 0,
+            "residual": 1.7006849303277292e-07
+          },
+          {
+            "method": "Adam",
+            "step": 250,
+            "phase": 0,
+            "residual": 1.308603599407712e-08
+          },
+          {
+            "method": "Adam",
+            "step": 300,
+            "phase": 0,
+            "residual": 9.559838763072657e-10
+          }
+        ]
+      },
+      "checkpoint": "trial004_attempt001.npz",
+      "certificate": {
+        "status": "certified",
+        "target": {
+          "n": 5,
+          "state": "Cluster",
+          "noise": "global_white",
+          "strength": 0.9586682388640801,
+          "excitations": 2,
+          "alpha": 0.5,
+          "white_floor": 0.0
+        },
+        "structure": {
+          "n": 5,
+          "kind": "FSEP",
+          "value": null,
+          "rule": "convex hull of single-qubit product states",
+          "partitions": [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ]
+          ]
+        },
+        "trial_strength": 0.9586682388640801,
+        "certified_strength": 0.958668244615498,
+        "certifies_trial_point": false,
+        "certificate_type": "global-white residual shrink to a noisier path point",
+        "buffer": 0.0,
+        "buffer_residual_upper": 7.690919582665108e-10,
+        "original_residual_upper": 7.69091941423031e-10,
+        "buffer_margin_lower": -1.3915252022398239e-07,
+        "pauli_factor_upper": 180.9309260463783,
+        "source_file": "trial004_attempt001.npz",
+        "source_sha256": "b90ab3c6473e5ca2cd08fdb41d32b236d68210b0a17b31c8cc506f219d73088a",
+        "elapsed_seconds": 0.0199721000099089,
+        "arithmetic_assumption": "IEEE-754 binary64 basic operations and sqrt; outward nextafter; no BLAS in interval residual reconstruction",
+        "guarantee": "Membership in the declared structure at certified_strength only; no global optimality claim",
+        "checkpoint": "trial004_attempt001.npz"
+      },
+      "trial": 4
+    },
+    {
+      "trial": 5,
+      "trial_strength": 0.9031622477653967,
+      "exclusion": {
+        "status": "certified_outside",
+        "target": {
+          "n": 5,
+          "state": "Cluster",
+          "noise": "global_white",
+          "strength": 0.9031622477653967,
+          "excitations": 2,
+          "alpha": 0.5,
+          "white_floor": 0.0
+        },
+        "structure_kind": "FSEP",
+        "witness_type": "npt",
+        "numerical_min_pt_eigenvalue": -0.02019505587463297,
+        "witnesses": [
+          {
+            "cut": [
+              0
+            ],
+            "expectation_upper": -0.02019505587463079,
+            "vector_real": [
+              0.1767766952966367,
+              0.17677669529663687,
+              0.17677669529663684,
+              -0.1767766952966369,
+              0.17677669529663692,
+              0.17677669529663695,
+              -0.17677669529663695,
+              0.17677669529663695,
+              -0.17677669529663695,
+              -0.17677669529663695,
+              -0.17677669529663695,
+              0.17677669529663695,
+              0.17677669529663692,
+              0.17677669529663692,
+              -0.17677669529663692,
+              0.17677669529663692,
+              -0.17677669529663695,
+              -0.17677669529663695,
+              -0.17677669529663695,
+              0.17677669529663695,
+              -0.17677669529663695,
+              -0.17677669529663695,
+              0.17677669529663692,
+              -0.17677669529663692,
+              -0.17677669529663692,
+              -0.17677669529663692,
+              -0.17677669529663692,
+              0.17677669529663692,
+              0.17677669529663692,
+              0.17677669529663692,
+              -0.17677669529663692,
+              0.17677669529663695
+            ],
+            "vector_imag": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "interpretation": "NPT excludes the named class only; it is not a GME certificate for BSEP"
+      },
+      "status": "certified_outside"
+    },
+    {
+      "trial": 6,
+      "trial_strength": 0.9309152461904473,
+      "exclusion": {
+        "status": "certified_outside",
+        "target": {
+          "n": 5,
+          "state": "Cluster",
+          "noise": "global_white",
+          "strength": 0.9309152461904473,
+          "excitations": 2,
+          "alpha": 0.5,
+          "white_floor": 0.0
+        },
+        "structure_kind": "FSEP",
+        "witness_type": "npt",
+        "numerical_min_pt_eigenvalue": -0.005451275461324817,
+        "witnesses": [
+          {
+            "cut": [
+              0
+            ],
+            "expectation_upper": -0.005451275461324303,
+            "vector_real": [
+              0.17677669529663695,
+              0.17677669529663675,
+              0.17677669529663687,
+              -0.17677669529663664,
+              0.17677669529663664,
+              0.17677669529663656,
+              -0.17677669529663656,
+              0.17677669529663656,
+              -0.17677669529663687,
+              -0.17677669529663687,
+              -0.17677669529663684,
+              0.17677669529663687,
+              0.17677669529663687,
+              0.17677669529663687,
+              -0.1767766952966369,
+              0.17677669529663692,
+              -0.17677669529663692,
+              -0.17677669529663703,
+              -0.17677669529663692,
+              0.17677669529663692,
+              -0.17677669529663695,
+              -0.17677669529663695,
+              0.17677669529663692,
+              -0.17677669529663692,
+              -0.17677669529663684,
+              -0.17677669529663684,
+              -0.17677669529663684,
+              0.17677669529663684,
+              0.17677669529663684,
+              0.17677669529663684,
+              -0.17677669529663687,
+              0.17677669529663687
+            ],
+            "vector_imag": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "interpretation": "NPT excludes the named class only; it is not a GME certificate for BSEP"
+      },
+      "status": "certified_outside"
+    },
+    {
+      "trial_strength": 0.9447917454029726,
+      "buffer": 0.0,
+      "fit_seed": 783414413,
+      "restart": 0,
+      "fit": {
+        "residual_extrapolated_target": 8.050184925285767e-10,
+        "status": "numerical_fit",
+        "seed": 783414413,
+        "initialization": "warm start",
+        "k_requested": 16,
+        "k_actual": 16,
+        "k_effective_seed_weights": 14.601253143430661,
+        "symmetry": true,
+        "adam_steps": 1250,
+        "lbfgs_steps": 0,
+        "elapsed_seconds": 0.0420317999960389,
+        "block_jit_compile_seconds": 0.0,
+        "history": [
+          {
+            "method": "Adam",
+            "step": 50,
+            "phase": 0,
+            "residual": 0.0017278330237260838
+          },
+          {
+            "method": "Adam",
+            "step": 100,
+            "phase": 0,
+            "residual": 0.0009187584620817632
+          },
+          {
+            "method": "Adam",
+            "step": 150,
+            "phase": 0,
+            "residual": 0.0005112393507962268
+          },
+          {
+            "method": "Adam",
+            "step": 200,
+            "phase": 0,
+            "residual": 0.00026721094143643883
+          },
+          {
+            "method": "Adam",
+            "step": 250,
+            "phase": 0,
+            "residual": 0.00013171562438737386
+          },
+          {
+            "method": "Adam",
+            "step": 300,
+            "phase": 0,
+            "residual": 6.212556291904881e-05
+          },
+          {
+            "method": "Adam",
+            "step": 350,
+            "phase": 0,
+            "residual": 2.8685485131616805e-05
+          },
+          {
+            "method": "Adam",
+            "step": 400,
+            "phase": 0,
+            "residual": 1.3305017203147893e-05
+          },
+          {
+            "method": "Adam",
+            "step": 450,
+            "phase": 0,
+            "residual": 6.351521952573361e-06
+          },
+          {
+            "method": "Adam",
+            "step": 500,
+            "phase": 0,
+            "residual": 3.1858537722703787e-06
+          },
+          {
+            "method": "Adam",
+            "step": 550,
+            "phase": 0,
+            "residual": 1.706342658013287e-06
+          },
+          {
+            "method": "Adam",
+            "step": 600,
+            "phase": 0,
+            "residual": 9.869385618613783e-07
+          },
+          {
+            "method": "Adam",
+            "step": 650,
+            "phase": 0,
+            "residual": 6.204202335307275e-07
+          },
+          {
+            "method": "Adam",
+            "step": 700,
+            "phase": 0,
+            "residual": 4.2467105021870274e-07
+          },
+          {
+            "method": "Adam",
+            "step": 750,
+            "phase": 0,
+            "residual": 3.157628676669959e-07
+          },
+          {
+            "method": "Adam",
+            "step": 800,
+            "phase": 0,
+            "residual": 2.5346936395483216e-07
+          },
+          {
+            "method": "Adam",
+            "step": 850,
+            "phase": 0,
+            "residual": 2.1755150646509724e-07
+          },
+          {
+            "method": "Adam",
+            "step": 900,
+            "phase": 0,
+            "residual": 1.9711637889366298e-07
+          },
+          {
+            "method": "Adam",
+            "step": 950,
+            "phase": 0,
+            "residual": 1.856089778892292e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1000,
+            "phase": 0,
+            "residual": 1.7831774895083377e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1050,
+            "phase": 1,
+            "residual": 1.781863873720689e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1100,
+            "phase": 1,
+            "residual": 1.781863873720689e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1150,
+            "phase": 1,
+            "residual": 1.2966573994004614e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1200,
+            "phase": 1,
+            "residual": 1.316726108269813e-08
+          },
+          {
+            "method": "Adam",
+            "step": 1250,
+            "phase": 1,
+            "residual": 8.050184769171419e-10
+          }
+        ]
+      },
+      "checkpoint": "trial007_attempt001.npz",
+      "certificate": {
+        "status": "certified",
+        "target": {
+          "n": 5,
+          "state": "Cluster",
+          "noise": "global_white",
+          "strength": 0.9447917454029726,
+          "excitations": 2,
+          "alpha": 0.5,
+          "white_floor": 0.0
+        },
+        "structure": {
+          "n": 5,
+          "kind": "FSEP",
+          "value": null,
+          "rule": "convex hull of single-qubit product states",
+          "partitions": [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ]
+          ]
+        },
+        "trial_strength": 0.9447917454029726,
+        "certified_strength": 0.9447917534442337,
+        "certifies_trial_point": false,
+        "certificate_type": "global-white residual shrink to a noisier path point",
+        "buffer": 0.0,
+        "buffer_residual_upper": 8.050213658124892e-10,
+        "original_residual_upper": 8.050213469058198e-10,
+        "buffer_margin_lower": -1.4565326120357397e-07,
+        "pauli_factor_upper": 180.9309260463783,
+        "source_file": "trial007_attempt001.npz",
+        "source_sha256": "81ebdc973f6736b6c2338c1051a096a7422529489515083d16444e715307f9b3",
+        "elapsed_seconds": 0.020707999996375293,
+        "arithmetic_assumption": "IEEE-754 binary64 basic operations and sqrt; outward nextafter; no BLAS in interval residual reconstruction",
+        "guarantee": "Membership in the declared structure at certified_strength only; no global optimality claim",
+        "checkpoint": "trial007_attempt001.npz"
+      },
+      "trial": 7
+    },
+    {
+      "trial_strength": 0.9435565592919777,
+      "buffer": 0.0,
+      "fit_seed": 199496490,
+      "restart": 0,
+      "fit": {
+        "residual_extrapolated_target": 8.45296705329096e-10,
+        "status": "numerical_fit",
+        "seed": 199496490,
+        "initialization": "warm start",
+        "k_requested": 16,
+        "k_actual": 16,
+        "k_effective_seed_weights": 14.4901294671426,
+        "symmetry": true,
+        "adam_steps": 1250,
+        "lbfgs_steps": 0,
+        "elapsed_seconds": 0.04119940000236966,
+        "block_jit_compile_seconds": 0.0,
+        "history": [
+          {
+            "method": "Adam",
+            "step": 50,
+            "phase": 0,
+            "residual": 0.0006663002025313481
+          },
+          {
+            "method": "Adam",
+            "step": 100,
+            "phase": 0,
+            "residual": 0.000359050532990554
+          },
+          {
+            "method": "Adam",
+            "step": 150,
+            "phase": 0,
+            "residual": 0.0002125073683760943
+          },
+          {
+            "method": "Adam",
+            "step": 200,
+            "phase": 0,
+            "residual": 0.00011802883293505935
+          },
+          {
+            "method": "Adam",
+            "step": 250,
+            "phase": 0,
+            "residual": 6.239786476342078e-05
+          },
+          {
+            "method": "Adam",
+            "step": 300,
+            "phase": 0,
+            "residual": 3.200365234569806e-05
+          },
+          {
+            "method": "Adam",
+            "step": 350,
+            "phase": 0,
+            "residual": 1.6236138545665305e-05
+          },
+          {
+            "method": "Adam",
+            "step": 400,
+            "phase": 0,
+            "residual": 8.306346143563556e-06
+          },
+          {
+            "method": "Adam",
+            "step": 450,
+            "phase": 0,
+            "residual": 4.364771340991478e-06
+          },
+          {
+            "method": "Adam",
+            "step": 500,
+            "phase": 0,
+            "residual": 2.3944834497800963e-06
+          },
+          {
+            "method": "Adam",
+            "step": 550,
+            "phase": 0,
+            "residual": 1.3896922315937825e-06
+          },
+          {
+            "method": "Adam",
+            "step": 600,
+            "phase": 0,
+            "residual": 8.615257205345657e-07
+          },
+          {
+            "method": "Adam",
+            "step": 650,
+            "phase": 0,
+            "residual": 5.738186881781812e-07
+          },
+          {
+            "method": "Adam",
+            "step": 700,
+            "phase": 0,
+            "residual": 4.114255227051132e-07
+          },
+          {
+            "method": "Adam",
+            "step": 750,
+            "phase": 0,
+            "residual": 3.170220282805677e-07
+          },
+          {
+            "method": "Adam",
+            "step": 800,
+            "phase": 0,
+            "residual": 2.6119739731458207e-07
+          },
+          {
+            "method": "Adam",
+            "step": 850,
+            "phase": 0,
+            "residual": 2.2823000969957968e-07
+          },
+          {
+            "method": "Adam",
+            "step": 900,
+            "phase": 0,
+            "residual": 2.0916828782877136e-07
+          },
+          {
+            "method": "Adam",
+            "step": 950,
+            "phase": 0,
+            "residual": 1.983242140271879e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1000,
+            "phase": 0,
+            "residual": 1.9140965746043336e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1050,
+            "phase": 1,
+            "residual": 1.9128477354432635e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1100,
+            "phase": 1,
+            "residual": 1.9128477354432635e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1150,
+            "phase": 1,
+            "residual": 1.5034065106623405e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1200,
+            "phase": 1,
+            "residual": 1.0045982966807076e-08
+          },
+          {
+            "method": "Adam",
+            "step": 1250,
+            "phase": 1,
+            "residual": 8.452967086024025e-10
+          }
+        ]
+      },
+      "checkpoint": "trial008_attempt001.npz",
+      "certificate": {
+        "status": "certified",
+        "target": {
+          "n": 5,
+          "state": "Cluster",
+          "noise": "global_white",
+          "strength": 0.9435565592919777,
+          "excitations": 2,
+          "alpha": 0.5,
+          "white_floor": 0.0
+        },
+        "structure": {
+          "n": 5,
+          "kind": "FSEP",
+          "value": null,
+          "rule": "convex hull of single-qubit product states",
+          "partitions": [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ]
+          ]
+        },
+        "trial_strength": 0.9435565592919777,
+        "certified_strength": 0.9435565679244811,
+        "certifies_trial_point": false,
+        "certificate_type": "global-white residual shrink to a noisier path point",
+        "buffer": 0.0,
+        "buffer_residual_upper": 8.452993618386589e-10,
+        "original_residual_upper": 8.452993417189406e-10,
+        "buffer_margin_lower": -1.5294079632388123e-07,
+        "pauli_factor_upper": 180.9309260463783,
+        "source_file": "trial008_attempt001.npz",
+        "source_sha256": "7bad60c874d1e4f77ebe2c7121f80429beb2de8d45166e874d28d601141ffa69",
+        "elapsed_seconds": 0.02178839998668991,
+        "arithmetic_assumption": "IEEE-754 binary64 basic operations and sqrt; outward nextafter; no BLAS in interval residual reconstruction",
+        "guarantee": "Membership in the declared structure at certified_strength only; no global optimality claim",
+        "checkpoint": "trial008_attempt001.npz"
+      },
+      "trial": 8
+    },
+    {
+      "trial": 9,
+      "trial_strength": 0.9372359070574642,
+      "exclusion": {
+        "status": "certified_outside",
+        "target": {
+          "n": 5,
+          "state": "Cluster",
+          "noise": "global_white",
+          "strength": 0.9372359070574642,
+          "excitations": 2,
+          "alpha": 0.5,
+          "white_floor": 0.0
+        },
+        "structure_kind": "FSEP",
+        "witness_type": "npt",
+        "numerical_min_pt_eigenvalue": -0.002093424375722154,
+        "witnesses": [
+          {
+            "cut": [
+              0
+            ],
+            "expectation_upper": -0.0020934243757217623,
+            "vector_real": [
+              0.1767766952966369,
+              0.17677669529663675,
+              0.17677669529663634,
+              -0.1767766952966366,
+              0.1767766952966366,
+              0.1767766952966366,
+              -0.1767766952966366,
+              0.1767766952966366,
+              -0.17677669529663698,
+              -0.17677669529663692,
+              -0.17677669529663692,
+              0.17677669529663687,
+              0.17677669529663684,
+              0.17677669529663687,
+              -0.17677669529663687,
+              0.17677669529663684,
+              -0.17677669529663695,
+              -0.17677669529663695,
+              -0.17677669529663692,
+              0.17677669529663692,
+              -0.17677669529663695,
+              -0.17677669529663692,
+              0.1767766952966369,
+              -0.17677669529663687,
+              -0.17677669529663687,
+              -0.17677669529663687,
+              -0.17677669529663687,
+              0.1767766952966369,
+              0.17677669529663687,
+              0.1767766952966369,
+              -0.1767766952966369,
+              0.17677669529663687
+            ],
+            "vector_imag": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "interpretation": "NPT excludes the named class only; it is not a GME certificate for BSEP"
+      },
+      "status": "certified_outside"
+    },
+    {
+      "trial": 10,
+      "trial_strength": 0.9403962374909727,
+      "exclusion": {
+        "status": "certified_outside",
+        "target": {
+          "n": 5,
+          "state": "Cluster",
+          "noise": "global_white",
+          "strength": 0.9403962374909727,
+          "excitations": 2,
+          "alpha": 0.5,
+          "white_floor": 0.0
+        },
+        "structure_kind": "FSEP",
+        "witness_type": "npt",
+        "numerical_min_pt_eigenvalue": -0.0004144988329207811,
+        "witnesses": [
+          {
+            "cut": [
+              0
+            ],
+            "expectation_upper": -0.0004144988329205499,
+            "vector_real": [
+              0.17677669529663656,
+              0.17677669529663625,
+              0.17677669529663684,
+              -0.17677669529663678,
+              0.17677669529663684,
+              0.1767766952966368,
+              -0.17677669529663678,
+              0.17677669529663678,
+              -0.17677669529663675,
+              -0.17677669529663678,
+              -0.1767766952966368,
+              0.17677669529663678,
+              0.1767766952966368,
+              0.17677669529663687,
+              -0.17677669529663687,
+              0.17677669529663687,
+              -0.17677669529663678,
+              -0.17677669529663675,
+              -0.1767766952966368,
+              0.17677669529663678,
+              -0.17677669529663684,
+              -0.1767766952966368,
+              0.17677669529663684,
+              -0.17677669529663684,
+              -0.1767766952966369,
+              -0.1767766952966369,
+              -0.1767766952966369,
+              0.17677669529663684,
+              0.17677669529663684,
+              0.17677669529663687,
+              -0.17677669529663687,
+              0.17677669529663687
+            ],
+            "vector_imag": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "interpretation": "NPT excludes the named class only; it is not a GME certificate for BSEP"
+      },
+      "status": "certified_outside"
+    },
+    {
+      "trial_strength": 0.9419764027077269,
+      "buffer": 0.0,
+      "fit_seed": 2817735070,
+      "restart": 0,
+      "fit": {
+        "residual_extrapolated_target": 2.581833006300274e-10,
+        "status": "numerical_fit",
+        "seed": 2817735070,
+        "initialization": "warm start",
+        "k_requested": 16,
+        "k_actual": 16,
+        "k_effective_seed_weights": 14.003094376302368,
+        "symmetry": true,
+        "adam_steps": 2500,
+        "lbfgs_steps": 150,
+        "elapsed_seconds": 0.7645372999977553,
+        "block_jit_compile_seconds": 0.6662351999984821,
+        "history": [
+          {
+            "method": "Adam",
+            "step": 50,
+            "phase": 0,
+            "residual": 0.0008733150463191944
+          },
+          {
+            "method": "Adam",
+            "step": 100,
+            "phase": 0,
+            "residual": 0.000577872358139343
+          },
+          {
+            "method": "Adam",
+            "step": 150,
+            "phase": 0,
+            "residual": 0.00040609950973389327
+          },
+          {
+            "method": "Adam",
+            "step": 200,
+            "phase": 0,
+            "residual": 0.0002797883654241561
+          },
+          {
+            "method": "Adam",
+            "step": 250,
+            "phase": 0,
+            "residual": 0.0001902884447589159
+          },
+          {
+            "method": "Adam",
+            "step": 300,
+            "phase": 0,
+            "residual": 0.00012915048754518987
+          },
+          {
+            "method": "Adam",
+            "step": 350,
+            "phase": 0,
+            "residual": 8.835676766845234e-05
+          },
+          {
+            "method": "Adam",
+            "step": 400,
+            "phase": 0,
+            "residual": 6.143634713534345e-05
+          },
+          {
+            "method": "Adam",
+            "step": 450,
+            "phase": 0,
+            "residual": 4.370259890536169e-05
+          },
+          {
+            "method": "Adam",
+            "step": 500,
+            "phase": 0,
+            "residual": 3.197232844435992e-05
+          },
+          {
+            "method": "Adam",
+            "step": 550,
+            "phase": 0,
+            "residual": 2.4156253984711952e-05
+          },
+          {
+            "method": "Adam",
+            "step": 600,
+            "phase": 0,
+            "residual": 1.890541551147986e-05
+          },
+          {
+            "method": "Adam",
+            "step": 650,
+            "phase": 0,
+            "residual": 1.5354140470367488e-05
+          },
+          {
+            "method": "Adam",
+            "step": 700,
+            "phase": 0,
+            "residual": 1.2946389671550669e-05
+          },
+          {
+            "method": "Adam",
+            "step": 750,
+            "phase": 0,
+            "residual": 1.132230281941605e-05
+          },
+          {
+            "method": "Adam",
+            "step": 800,
+            "phase": 0,
+            "residual": 1.0245004926750945e-05
+          },
+          {
+            "method": "Adam",
+            "step": 850,
+            "phase": 0,
+            "residual": 9.553167978008561e-06
+          },
+          {
+            "method": "Adam",
+            "step": 900,
+            "phase": 0,
+            "residual": 9.129578416115951e-06
+          },
+          {
+            "method": "Adam",
+            "step": 950,
+            "phase": 0,
+            "residual": 8.8796385614615e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1000,
+            "phase": 0,
+            "residual": 8.7165918729871e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1050,
+            "phase": 1,
+            "residual": 8.71362066431185e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1100,
+            "phase": 1,
+            "residual": 2.0994900743946858e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1150,
+            "phase": 1,
+            "residual": 1.0211329640758984e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1200,
+            "phase": 1,
+            "residual": 8.579539296390608e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1250,
+            "phase": 1,
+            "residual": 7.167502119590867e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1300,
+            "phase": 1,
+            "residual": 5.882006967991354e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1350,
+            "phase": 1,
+            "residual": 4.7617578722792924e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1400,
+            "phase": 1,
+            "residual": 3.824729776291112e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1450,
+            "phase": 1,
+            "residual": 3.0691716521834634e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1500,
+            "phase": 1,
+            "residual": 2.478536819605988e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1550,
+            "phase": 1,
+            "residual": 2.0281976478762404e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1600,
+            "phase": 1,
+            "residual": 1.6915618889965826e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1650,
+            "phase": 1,
+            "residual": 1.444118646846778e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1700,
+            "phase": 1,
+            "residual": 1.265297194217756e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1750,
+            "phase": 1,
+            "residual": 1.138760065790375e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1800,
+            "phase": 1,
+            "residual": 1.0518418234088756e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1850,
+            "phase": 1,
+            "residual": 9.946408029625394e-08
+          },
+          {
+            "method": "Adam",
+            "step": 1900,
+            "phase": 1,
+            "residual": 9.590444622339581e-08
+          },
+          {
+            "method": "Adam",
+            "step": 1950,
+            "phase": 1,
+            "residual": 9.378255263904678e-08
+          },
+          {
+            "method": "Adam",
+            "step": 2000,
+            "phase": 1,
+            "residual": 9.238957658055945e-08
+          },
+          {
+            "method": "Adam",
+            "step": 2050,
+            "phase": 2,
+            "residual": 9.236412947648663e-08
+          },
+          {
+            "method": "Adam",
+            "step": 2100,
+            "phase": 2,
+            "residual": 9.236412947648663e-08
+          },
+          {
+            "method": "Adam",
+            "step": 2150,
+            "phase": 2,
+            "residual": 9.236412947648663e-08
+          },
+          {
+            "method": "Adam",
+            "step": 2200,
+            "phase": 2,
+            "residual": 9.236412947648663e-08
+          },
+          {
+            "method": "Adam",
+            "step": 2250,
+            "phase": 2,
+            "residual": 9.236412947648663e-08
+          },
+          {
+            "method": "Adam",
+            "step": 2300,
+            "phase": 2,
+            "residual": 9.236412947648663e-08
+          },
+          {
+            "method": "Adam",
+            "step": 2350,
+            "phase": 2,
+            "residual": 9.236412947648663e-08
+          },
+          {
+            "method": "Adam",
+            "step": 2400,
+            "phase": 2,
+            "residual": 9.236412947648663e-08
+          },
+          {
+            "method": "Adam",
+            "step": 2450,
+            "phase": 2,
+            "residual": 9.236412947648663e-08
+          },
+          {
+            "method": "Adam",
+            "step": 2500,
+            "phase": 2,
+            "residual": 9.236412947648663e-08
+          },
+          {
+            "method": "L-BFGS",
+            "step": 50,
+            "residual": 1.2577847195045527e-08
+          },
+          {
+            "method": "L-BFGS",
+            "step": 100,
+            "residual": 1.1535762088979344e-09
+          },
+          {
+            "method": "L-BFGS",
+            "step": 150,
+            "residual": 2.5937992126107897e-10
+          }
+        ]
+      },
+      "checkpoint": "trial011_attempt001.npz",
+      "certificate": {
+        "status": "certified",
+        "target": {
+          "n": 5,
+          "state": "Cluster",
+          "noise": "global_white",
+          "strength": 0.9419764027077269,
+          "excitations": 2,
+          "alpha": 0.5,
+          "white_floor": 0.0
+        },
+        "structure": {
+          "n": 5,
+          "kind": "FSEP",
+          "value": null,
+          "rule": "convex hull of single-qubit product states",
+          "partitions": [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ]
+          ]
+        },
+        "trial_strength": 0.9419764027077269,
+        "certified_strength": 0.9419764054182188,
+        "certifies_trial_point": false,
+        "certificate_type": "global-white residual shrink to a noisier path point",
+        "buffer": 0.0,
+        "buffer_residual_upper": 2.5818480978857295e-10,
+        "original_residual_upper": 2.5818479685454544e-10,
+        "buffer_margin_lower": -4.671361672615455e-08,
+        "pauli_factor_upper": 180.9309260463783,
+        "source_file": "trial011_attempt001.npz",
+        "source_sha256": "fa21ca11c5419c870e5c8a031aef9420a75bdf994ad3301415e300ec6da0c27b",
+        "elapsed_seconds": 0.028490700002294034,
+        "arithmetic_assumption": "IEEE-754 binary64 basic operations and sqrt; outward nextafter; no BLAS in interval residual reconstruction",
+        "guarantee": "Membership in the declared structure at certified_strength only; no global optimality claim",
+        "checkpoint": "trial011_attempt001.npz"
+      },
+      "trial": 11
+    },
+    {
+      "trial_strength": 0.9417814008520216,
+      "buffer": 0.0,
+      "fit_seed": 2557696014,
+      "restart": 0,
+      "fit": {
+        "residual_extrapolated_target": 7.842585732463656e-10,
+        "status": "numerical_fit",
+        "seed": 2557696014,
+        "initialization": "warm start",
+        "k_requested": 16,
+        "k_actual": 16,
+        "k_effective_seed_weights": 13.855672379269993,
+        "symmetry": true,
+        "adam_steps": 1250,
+        "lbfgs_steps": 0,
+        "elapsed_seconds": 0.04272829998808447,
+        "block_jit_compile_seconds": 0.0,
+        "history": [
+          {
+            "method": "Adam",
+            "step": 50,
+            "phase": 0,
+            "residual": 0.0001919308312293628
+          },
+          {
+            "method": "Adam",
+            "step": 100,
+            "phase": 0,
+            "residual": 3.177562327590382e-05
+          },
+          {
+            "method": "Adam",
+            "step": 150,
+            "phase": 0,
+            "residual": 1.3330617514394541e-05
+          },
+          {
+            "method": "Adam",
+            "step": 200,
+            "phase": 0,
+            "residual": 8.716749400267328e-06
+          },
+          {
+            "method": "Adam",
+            "step": 250,
+            "phase": 0,
+            "residual": 4.854168906844258e-06
+          },
+          {
+            "method": "Adam",
+            "step": 300,
+            "phase": 0,
+            "residual": 2.0937673284706605e-06
+          },
+          {
+            "method": "Adam",
+            "step": 350,
+            "phase": 0,
+            "residual": 1.088873814677682e-06
+          },
+          {
+            "method": "Adam",
+            "step": 400,
+            "phase": 0,
+            "residual": 6.240601518872106e-07
+          },
+          {
+            "method": "Adam",
+            "step": 450,
+            "phase": 0,
+            "residual": 4.0039975400986086e-07
+          },
+          {
+            "method": "Adam",
+            "step": 500,
+            "phase": 0,
+            "residual": 2.8963182868535193e-07
+          },
+          {
+            "method": "Adam",
+            "step": 550,
+            "phase": 0,
+            "residual": 2.2965920997040213e-07
+          },
+          {
+            "method": "Adam",
+            "step": 600,
+            "phase": 0,
+            "residual": 1.9306318935394633e-07
+          },
+          {
+            "method": "Adam",
+            "step": 650,
+            "phase": 0,
+            "residual": 1.6860249357807508e-07
+          },
+          {
+            "method": "Adam",
+            "step": 700,
+            "phase": 0,
+            "residual": 1.5151306065394665e-07
+          },
+          {
+            "method": "Adam",
+            "step": 750,
+            "phase": 0,
+            "residual": 1.3948527606750766e-07
+          },
+          {
+            "method": "Adam",
+            "step": 800,
+            "phase": 0,
+            "residual": 1.311782374506886e-07
+          },
+          {
+            "method": "Adam",
+            "step": 850,
+            "phase": 0,
+            "residual": 1.2566752385098007e-07
+          },
+          {
+            "method": "Adam",
+            "step": 900,
+            "phase": 0,
+            "residual": 1.2221392897007265e-07
+          },
+          {
+            "method": "Adam",
+            "step": 950,
+            "phase": 0,
+            "residual": 1.2014472557684485e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1000,
+            "phase": 0,
+            "residual": 1.1878171922764434e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1050,
+            "phase": 1,
+            "residual": 1.1875678577099882e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1100,
+            "phase": 1,
+            "residual": 1.1875678577099882e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1150,
+            "phase": 1,
+            "residual": 1.1875678577099882e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1200,
+            "phase": 1,
+            "residual": 1.1448012836884933e-08
+          },
+          {
+            "method": "Adam",
+            "step": 1250,
+            "phase": 1,
+            "residual": 7.842585691118765e-10
+          }
+        ]
+      },
+      "checkpoint": "trial012_attempt001.npz",
+      "certificate": {
+        "status": "certified",
+        "target": {
+          "n": 5,
+          "state": "Cluster",
+          "noise": "global_white",
+          "strength": 0.9417814008520216,
+          "excitations": 2,
+          "alpha": 0.5,
+          "white_floor": 0.0
+        },
+        "structure": {
+          "n": 5,
+          "kind": "FSEP",
+          "value": null,
+          "rule": "convex hull of single-qubit product states",
+          "partitions": [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ]
+          ]
+        },
+        "trial_strength": 0.9417814008520216,
+        "certified_strength": 0.9417814091130652,
+        "certifies_trial_point": false,
+        "certificate_type": "global-white residual shrink to a noisier path point",
+        "buffer": 0.0,
+        "buffer_residual_upper": 7.842606416008529e-10,
+        "original_residual_upper": 7.842606241984907e-10,
+        "buffer_margin_lower": -1.4189700414656916e-07,
+        "pauli_factor_upper": 180.9309260463783,
+        "source_file": "trial012_attempt001.npz",
+        "source_sha256": "5d3d9c0713c2d2b0619f6924ae2343f1261b256228b41973b94bafd06dc4ef64",
+        "elapsed_seconds": 0.02361969999037683,
+        "arithmetic_assumption": "IEEE-754 binary64 basic operations and sqrt; outward nextafter; no BLAS in interval residual reconstruction",
+        "guarantee": "Membership in the declared structure at certified_strength only; no global optimality claim",
+        "checkpoint": "trial012_attempt001.npz"
+      },
+      "trial": 12
+    },
+    {
+      "trial": 13,
+      "trial_strength": 0.9410888233020189,
+      "exclusion": {
+        "status": "certified_outside",
+        "target": {
+          "n": 5,
+          "state": "Cluster",
+          "noise": "global_white",
+          "strength": 0.9410888233020189,
+          "excitations": 2,
+          "alpha": 0.5,
+          "white_floor": 0.0
+        },
+        "structure_kind": "FSEP",
+        "witness_type": "npt",
+        "numerical_min_pt_eigenvalue": -4.6562620802427794e-05,
+        "witnesses": [
+          {
+            "cut": [
+              0
+            ],
+            "expectation_upper": -4.6562620802213224e-05,
+            "vector_real": [
+              0.17677669529663698,
+              0.1767766952966371,
+              0.17677669529663714,
+              -0.1767766952966371,
+              0.1767766952966371,
+              0.1767766952966371,
+              -0.1767766952966371,
+              0.1767766952966372,
+              -0.17677669529663703,
+              -0.176776695296637,
+              -0.17677669529663703,
+              0.17677669529663703,
+              0.17677669529663706,
+              0.17677669529663706,
+              -0.1767766952966371,
+              0.1767766952966371,
+              -0.17677669529663706,
+              -0.17677669529663706,
+              -0.17677669529663703,
+              0.17677669529663703,
+              -0.17677669529663706,
+              -0.17677669529663706,
+              0.1767766952966371,
+              -0.1767766952966371,
+              -0.1767766952966372,
+              -0.17677669529663706,
+              -0.1767766952966372,
+              0.17677669529663706,
+              0.1767766952966372,
+              0.17677669529663706,
+              -0.17677669529663706,
+              0.17677669529663706
+            ],
+            "vector_imag": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "interpretation": "NPT excludes the named class only; it is not a GME certificate for BSEP"
+      },
+      "status": "certified_outside"
+    },
+    {
+      "trial_strength": 0.941435116207542,
+      "buffer": 0.0,
+      "fit_seed": 1681566548,
+      "restart": 0,
+      "fit": {
+        "residual_extrapolated_target": 6.400536242632871e-10,
+        "status": "numerical_fit",
+        "seed": 1681566548,
+        "initialization": "warm start",
+        "k_requested": 16,
+        "k_actual": 16,
+        "k_effective_seed_weights": 13.436673346879337,
+        "symmetry": true,
+        "adam_steps": 2500,
+        "lbfgs_steps": 50,
+        "elapsed_seconds": 0.07845950000046287,
+        "block_jit_compile_seconds": 0.0,
+        "history": [
+          {
+            "method": "Adam",
+            "step": 50,
+            "phase": 0,
+            "residual": 0.00024336617372269182
+          },
+          {
+            "method": "Adam",
+            "step": 100,
+            "phase": 0,
+            "residual": 0.0001342278994363295
+          },
+          {
+            "method": "Adam",
+            "step": 150,
+            "phase": 0,
+            "residual": 0.00011017729070964245
+          },
+          {
+            "method": "Adam",
+            "step": 200,
+            "phase": 0,
+            "residual": 9.219681272269135e-05
+          },
+          {
+            "method": "Adam",
+            "step": 250,
+            "phase": 0,
+            "residual": 7.70306362816217e-05
+          },
+          {
+            "method": "Adam",
+            "step": 300,
+            "phase": 0,
+            "residual": 6.414706725082647e-05
+          },
+          {
+            "method": "Adam",
+            "step": 350,
+            "phase": 0,
+            "residual": 5.3309876887404994e-05
+          },
+          {
+            "method": "Adam",
+            "step": 400,
+            "phase": 0,
+            "residual": 4.434047213225898e-05
+          },
+          {
+            "method": "Adam",
+            "step": 450,
+            "phase": 0,
+            "residual": 3.7047698470507255e-05
+          },
+          {
+            "method": "Adam",
+            "step": 500,
+            "phase": 0,
+            "residual": 3.12215149731199e-05
+          },
+          {
+            "method": "Adam",
+            "step": 550,
+            "phase": 0,
+            "residual": 2.6645254584667366e-05
+          },
+          {
+            "method": "Adam",
+            "step": 600,
+            "phase": 0,
+            "residual": 2.3109838337141686e-05
+          },
+          {
+            "method": "Adam",
+            "step": 650,
+            "phase": 0,
+            "residual": 2.04251538926801e-05
+          },
+          {
+            "method": "Adam",
+            "step": 700,
+            "phase": 0,
+            "residual": 1.842654472557959e-05
+          },
+          {
+            "method": "Adam",
+            "step": 750,
+            "phase": 0,
+            "residual": 1.69760169376544e-05
+          },
+          {
+            "method": "Adam",
+            "step": 800,
+            "phase": 0,
+            "residual": 1.5959225776565376e-05
+          },
+          {
+            "method": "Adam",
+            "step": 850,
+            "phase": 0,
+            "residual": 1.5279817393784833e-05
+          },
+          {
+            "method": "Adam",
+            "step": 900,
+            "phase": 0,
+            "residual": 1.4852515869711206e-05
+          },
+          {
+            "method": "Adam",
+            "step": 950,
+            "phase": 0,
+            "residual": 1.4596049056403475e-05
+          },
+          {
+            "method": "Adam",
+            "step": 1000,
+            "phase": 0,
+            "residual": 1.4426954198987567e-05
+          },
+          {
+            "method": "Adam",
+            "step": 1050,
+            "phase": 1,
+            "residual": 1.4423859894173716e-05
+          },
+          {
+            "method": "Adam",
+            "step": 1100,
+            "phase": 1,
+            "residual": 6.344817796501182e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1150,
+            "phase": 1,
+            "residual": 4.226660739377668e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1200,
+            "phase": 1,
+            "residual": 2.939222617401785e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1250,
+            "phase": 1,
+            "residual": 2.020060309293913e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1300,
+            "phase": 1,
+            "residual": 1.3757635801364986e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1350,
+            "phase": 1,
+            "residual": 9.35943508417434e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1400,
+            "phase": 1,
+            "residual": 6.415813596777125e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1450,
+            "phase": 1,
+            "residual": 4.469843259498028e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1500,
+            "phase": 1,
+            "residual": 3.190243512945971e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1550,
+            "phase": 1,
+            "residual": 2.3484213535790334e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1600,
+            "phase": 1,
+            "residual": 1.7922150286743756e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1650,
+            "phase": 1,
+            "residual": 1.4227236758715964e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1700,
+            "phase": 1,
+            "residual": 1.1764895940816352e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1750,
+            "phase": 1,
+            "residual": 1.0129023797930507e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1800,
+            "phase": 1,
+            "residual": 9.057293054623847e-08
+          },
+          {
+            "method": "Adam",
+            "step": 1850,
+            "phase": 1,
+            "residual": 8.375478079926268e-08
+          },
+          {
+            "method": "Adam",
+            "step": 1900,
+            "phase": 1,
+            "residual": 7.960769025074013e-08
+          },
+          {
+            "method": "Adam",
+            "step": 1950,
+            "phase": 1,
+            "residual": 7.717114412423104e-08
+          },
+          {
+            "method": "Adam",
+            "step": 2000,
+            "phase": 1,
+            "residual": 7.558596709160778e-08
+          },
+          {
+            "method": "Adam",
+            "step": 2050,
+            "phase": 2,
+            "residual": 7.555711094301006e-08
+          },
+          {
+            "method": "Adam",
+            "step": 2100,
+            "phase": 2,
+            "residual": 7.555711094301006e-08
+          },
+          {
+            "method": "Adam",
+            "step": 2150,
+            "phase": 2,
+            "residual": 7.555711094301006e-08
+          },
+          {
+            "method": "Adam",
+            "step": 2200,
+            "phase": 2,
+            "residual": 6.328104326710019e-08
+          },
+          {
+            "method": "Adam",
+            "step": 2250,
+            "phase": 2,
+            "residual": 1.6197634046486988e-08
+          },
+          {
+            "method": "Adam",
+            "step": 2300,
+            "phase": 2,
+            "residual": 5.1986246073827534e-09
+          },
+          {
+            "method": "Adam",
+            "step": 2350,
+            "phase": 2,
+            "residual": 2.3988122444695534e-09
+          },
+          {
+            "method": "Adam",
+            "step": 2400,
+            "phase": 2,
+            "residual": 1.5314387149061617e-09
+          },
+          {
+            "method": "Adam",
+            "step": 2450,
+            "phase": 2,
+            "residual": 1.2406859291545998e-09
+          },
+          {
+            "method": "Adam",
+            "step": 2500,
+            "phase": 2,
+            "residual": 1.1437739093491992e-09
+          },
+          {
+            "method": "L-BFGS",
+            "step": 50,
+            "residual": 6.472516599298123e-10
+          }
+        ]
+      },
+      "checkpoint": "trial014_attempt001.npz",
+      "certificate": {
+        "status": "certified",
+        "target": {
+          "n": 5,
+          "state": "Cluster",
+          "noise": "global_white",
+          "strength": 0.941435116207542,
+          "excitations": 2,
+          "alpha": 0.5,
+          "white_floor": 0.0
+        },
+        "structure": {
+          "n": 5,
+          "kind": "FSEP",
+          "value": null,
+          "rule": "convex hull of single-qubit product states",
+          "partitions": [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ]
+          ]
+        },
+        "trial_strength": 0.941435116207542,
+        "certified_strength": 0.9414351229896925,
+        "certifies_trial_point": false,
+        "certificate_type": "global-white residual shrink to a noisier path point",
+        "buffer": 0.0,
+        "buffer_residual_upper": 6.400551215145984e-10,
+        "original_residual_upper": 6.400551074387551e-10,
+        "buffer_margin_lower": -1.1580576585636351e-07,
+        "pauli_factor_upper": 180.9309260463783,
+        "source_file": "trial014_attempt001.npz",
+        "source_sha256": "34e88b823c884c61e456476a9553f505a8317d52740c7da1ddf3d849bd614ffe",
+        "elapsed_seconds": 0.02082400000654161,
+        "arithmetic_assumption": "IEEE-754 binary64 basic operations and sqrt; outward nextafter; no BLAS in interval residual reconstruction",
+        "guarantee": "Membership in the declared structure at certified_strength only; no global optimality claim",
+        "checkpoint": "trial014_attempt001.npz"
+      },
+      "trial": 14
+    },
+    {
+      "trial_strength": 0.9412619731458557,
+      "buffer": 0.0,
+      "fit_seed": 460743694,
+      "restart": 0,
+      "fit": {
+        "residual_extrapolated_target": 8.556144722361797e-10,
+        "status": "numerical_fit",
+        "seed": 460743694,
+        "initialization": "warm start",
+        "k_requested": 16,
+        "k_actual": 16,
+        "k_effective_seed_weights": 13.26470360297957,
+        "symmetry": true,
+        "adam_steps": 1500,
+        "lbfgs_steps": 0,
+        "elapsed_seconds": 0.0452581999998074,
+        "block_jit_compile_seconds": 0.0,
+        "history": [
+          {
+            "method": "Adam",
+            "step": 50,
+            "phase": 0,
+            "residual": 0.00017041627540766442
+          },
+          {
+            "method": "Adam",
+            "step": 100,
+            "phase": 0,
+            "residual": 7.554397598329608e-05
+          },
+          {
+            "method": "Adam",
+            "step": 150,
+            "phase": 0,
+            "residual": 5.653085612404923e-05
+          },
+          {
+            "method": "Adam",
+            "step": 200,
+            "phase": 0,
+            "residual": 4.3637897188282234e-05
+          },
+          {
+            "method": "Adam",
+            "step": 250,
+            "phase": 0,
+            "residual": 3.372545376881364e-05
+          },
+          {
+            "method": "Adam",
+            "step": 300,
+            "phase": 0,
+            "residual": 2.6198356941615424e-05
+          },
+          {
+            "method": "Adam",
+            "step": 350,
+            "phase": 0,
+            "residual": 2.0547241830288533e-05
+          },
+          {
+            "method": "Adam",
+            "step": 400,
+            "phase": 0,
+            "residual": 1.633012463085031e-05
+          },
+          {
+            "method": "Adam",
+            "step": 450,
+            "phase": 0,
+            "residual": 1.3191112199608916e-05
+          },
+          {
+            "method": "Adam",
+            "step": 500,
+            "phase": 0,
+            "residual": 1.0856895081819111e-05
+          },
+          {
+            "method": "Adam",
+            "step": 550,
+            "phase": 0,
+            "residual": 9.122917141596982e-06
+          },
+          {
+            "method": "Adam",
+            "step": 600,
+            "phase": 0,
+            "residual": 7.838089455857496e-06
+          },
+          {
+            "method": "Adam",
+            "step": 650,
+            "phase": 0,
+            "residual": 6.891460643595943e-06
+          },
+          {
+            "method": "Adam",
+            "step": 700,
+            "phase": 0,
+            "residual": 6.2015484524197665e-06
+          },
+          {
+            "method": "Adam",
+            "step": 750,
+            "phase": 0,
+            "residual": 5.708058181757867e-06
+          },
+          {
+            "method": "Adam",
+            "step": 800,
+            "phase": 0,
+            "residual": 5.365468445213925e-06
+          },
+          {
+            "method": "Adam",
+            "step": 850,
+            "phase": 0,
+            "residual": 5.1379840664381915e-06
+          },
+          {
+            "method": "Adam",
+            "step": 900,
+            "phase": 0,
+            "residual": 4.9954683833951435e-06
+          },
+          {
+            "method": "Adam",
+            "step": 950,
+            "phase": 0,
+            "residual": 4.910129011268424e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1000,
+            "phase": 0,
+            "residual": 4.853941512416407e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1050,
+            "phase": 1,
+            "residual": 4.852913889157874e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1100,
+            "phase": 1,
+            "residual": 1.7025094627748922e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1150,
+            "phase": 1,
+            "residual": 2.87896886972528e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1200,
+            "phase": 1,
+            "residual": 1.3628690888797642e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1250,
+            "phase": 1,
+            "residual": 5.668772396861966e-08
+          },
+          {
+            "method": "Adam",
+            "step": 1300,
+            "phase": 1,
+            "residual": 2.2998376346519418e-08
+          },
+          {
+            "method": "Adam",
+            "step": 1350,
+            "phase": 1,
+            "residual": 9.659932272133271e-09
+          },
+          {
+            "method": "Adam",
+            "step": 1400,
+            "phase": 1,
+            "residual": 4.144722087860226e-09
+          },
+          {
+            "method": "Adam",
+            "step": 1450,
+            "phase": 1,
+            "residual": 1.8438741046980412e-09
+          },
+          {
+            "method": "Adam",
+            "step": 1500,
+            "phase": 1,
+            "residual": 8.679972286131219e-10
+          }
+        ]
+      },
+      "checkpoint": "trial015_attempt001.npz",
+      "certificate": {
+        "status": "certified",
+        "target": {
+          "n": 5,
+          "state": "Cluster",
+          "noise": "global_white",
+          "strength": 0.9412619731458557,
+          "excitations": 2,
+          "alpha": 0.5,
+          "white_floor": 0.0
+        },
+        "structure": {
+          "n": 5,
+          "kind": "FSEP",
+          "value": null,
+          "rule": "convex hull of single-qubit product states",
+          "partitions": [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ]
+          ]
+        },
+        "trial_strength": 0.9412619731458557,
+        "certified_strength": 0.9412619822389412,
+        "certifies_trial_point": false,
+        "certificate_type": "global-white residual shrink to a noisier path point",
+        "buffer": 0.0,
+        "buffer_residual_upper": 8.556165642446963e-10,
+        "original_residual_upper": 8.556165440604399e-10,
+        "buffer_margin_lower": -1.5480749730941348e-07,
+        "pauli_factor_upper": 180.9309260463783,
+        "source_file": "trial015_attempt001.npz",
+        "source_sha256": "ad07c6ab18ca9e1c4cd453b580f29ad84ab4a6d65d061189b7ade8e3b51ce418",
+        "elapsed_seconds": 0.02039109999896027,
+        "arithmetic_assumption": "IEEE-754 binary64 basic operations and sqrt; outward nextafter; no BLAS in interval residual reconstruction",
+        "guarantee": "Membership in the declared structure at certified_strength only; no global optimality claim",
+        "checkpoint": "trial015_attempt001.npz"
+      },
+      "trial": 15
+    },
+    {
+      "trial": 16,
+      "trial_strength": 0.9411423845489982,
+      "exclusion": {
+        "status": "certified_outside",
+        "target": {
+          "n": 5,
+          "state": "Cluster",
+          "noise": "global_white",
+          "strength": 0.9411423845489982,
+          "excitations": 2,
+          "alpha": 0.5,
+          "white_floor": 0.0
+        },
+        "structure_kind": "FSEP",
+        "witness_type": "npt",
+        "numerical_min_pt_eigenvalue": -1.810820834469617e-05,
+        "witnesses": [
+          {
+            "cut": [
+              0
+            ],
+            "expectation_upper": -1.8108208344482908e-05,
+            "vector_real": [
+              0.1767766952966362,
+              0.17677669529663664,
+              0.1767766952966372,
+              -0.17677669529663684,
+              0.17677669529663684,
+              0.17677669529663684,
+              -0.17677669529663687,
+              0.17677669529663687,
+              -0.1767766952966368,
+              -0.17677669529663687,
+              -0.17677669529663687,
+              0.17677669529663687,
+              0.17677669529663684,
+              0.17677669529663684,
+              -0.17677669529663678,
+              0.17677669529663678,
+              -0.1767766952966368,
+              -0.1767766952966368,
+              -0.1767766952966368,
+              0.1767766952966368,
+              -0.1767766952966368,
+              -0.17677669529663678,
+              0.17677669529663678,
+              -0.17677669529663678,
+              -0.17677669529663684,
+              -0.17677669529663684,
+              -0.17677669529663684,
+              0.17677669529663678,
+              0.17677669529663678,
+              0.17677669529663687,
+              -0.17677669529663684,
+              0.17677669529663684
+            ],
+            "vector_imag": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "interpretation": "NPT excludes the named class only; it is not a GME certificate for BSEP"
+      },
+      "status": "certified_outside"
+    },
+    {
+      "trial_strength": 0.9412021833939697,
+      "buffer": 0.0,
+      "fit_seed": 3070473364,
+      "restart": 0,
+      "fit": {
+        "residual_extrapolated_target": 3.7130486373255727e-10,
+        "status": "numerical_fit",
+        "seed": 3070473364,
+        "initialization": "warm start",
+        "k_requested": 16,
+        "k_actual": 16,
+        "k_effective_seed_weights": 13.191424997384434,
+        "symmetry": true,
+        "adam_steps": 1400,
+        "lbfgs_steps": 0,
+        "elapsed_seconds": 0.04463920000125654,
+        "block_jit_compile_seconds": 0.0,
+        "history": [
+          {
+            "method": "Adam",
+            "step": 50,
+            "phase": 0,
+            "residual": 5.88486862778556e-05
+          },
+          {
+            "method": "Adam",
+            "step": 100,
+            "phase": 0,
+            "residual": 2.8630633422695313e-05
+          },
+          {
+            "method": "Adam",
+            "step": 150,
+            "phase": 0,
+            "residual": 1.785245935585799e-05
+          },
+          {
+            "method": "Adam",
+            "step": 200,
+            "phase": 0,
+            "residual": 1.3460175145263029e-05
+          },
+          {
+            "method": "Adam",
+            "step": 250,
+            "phase": 0,
+            "residual": 1.0500282146077614e-05
+          },
+          {
+            "method": "Adam",
+            "step": 300,
+            "phase": 0,
+            "residual": 8.382253164463855e-06
+          },
+          {
+            "method": "Adam",
+            "step": 350,
+            "phase": 0,
+            "residual": 6.82774538905567e-06
+          },
+          {
+            "method": "Adam",
+            "step": 400,
+            "phase": 0,
+            "residual": 5.66778245006903e-06
+          },
+          {
+            "method": "Adam",
+            "step": 450,
+            "phase": 0,
+            "residual": 4.792491036651622e-06
+          },
+          {
+            "method": "Adam",
+            "step": 500,
+            "phase": 0,
+            "residual": 4.127424231767559e-06
+          },
+          {
+            "method": "Adam",
+            "step": 550,
+            "phase": 0,
+            "residual": 3.6206288170026833e-06
+          },
+          {
+            "method": "Adam",
+            "step": 600,
+            "phase": 0,
+            "residual": 3.2350041702094353e-06
+          },
+          {
+            "method": "Adam",
+            "step": 650,
+            "phase": 0,
+            "residual": 2.9435286306444554e-06
+          },
+          {
+            "method": "Adam",
+            "step": 700,
+            "phase": 0,
+            "residual": 2.7261286822954774e-06
+          },
+          {
+            "method": "Adam",
+            "step": 750,
+            "phase": 0,
+            "residual": 2.567522199091251e-06
+          },
+          {
+            "method": "Adam",
+            "step": 800,
+            "phase": 0,
+            "residual": 2.45565044484785e-06
+          },
+          {
+            "method": "Adam",
+            "step": 850,
+            "phase": 0,
+            "residual": 2.380470089565825e-06
+          },
+          {
+            "method": "Adam",
+            "step": 900,
+            "phase": 0,
+            "residual": 2.3329732681399374e-06
+          },
+          {
+            "method": "Adam",
+            "step": 950,
+            "phase": 0,
+            "residual": 2.3043759527487593e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1000,
+            "phase": 0,
+            "residual": 2.285482292537293e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1050,
+            "phase": 1,
+            "residual": 2.2851362753583626e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1100,
+            "phase": 1,
+            "residual": 1.925746067345288e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1150,
+            "phase": 1,
+            "residual": 2.0652904373050475e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1200,
+            "phase": 1,
+            "residual": 5.2009910977887466e-08
+          },
+          {
+            "method": "Adam",
+            "step": 1250,
+            "phase": 1,
+            "residual": 1.2547098358493566e-08
+          },
+          {
+            "method": "Adam",
+            "step": 1300,
+            "phase": 1,
+            "residual": 3.456525898241603e-09
+          },
+          {
+            "method": "Adam",
+            "step": 1350,
+            "phase": 1,
+            "residual": 1.1084124047272034e-09
+          },
+          {
+            "method": "Adam",
+            "step": 1400,
+            "phase": 1,
+            "residual": 3.7916866299010186e-10
+          }
+        ]
+      },
+      "checkpoint": "trial017_attempt001.npz",
+      "certificate": {
+        "status": "certified",
+        "target": {
+          "n": 5,
+          "state": "Cluster",
+          "noise": "global_white",
+          "strength": 0.9412021833939697,
+          "excitations": 2,
+          "alpha": 0.5,
+          "white_floor": 0.0
+        },
+        "structure": {
+          "n": 5,
+          "kind": "FSEP",
+          "value": null,
+          "rule": "convex hull of single-qubit product states",
+          "partitions": [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ]
+          ]
+        },
+        "trial_strength": 0.9412021833939697,
+        "certified_strength": 0.9412021873440499,
+        "certifies_trial_point": false,
+        "certificate_type": "global-white residual shrink to a noisier path point",
+        "buffer": 0.0,
+        "buffer_residual_upper": 3.7130597515893856e-10,
+        "original_residual_upper": 3.713059620313333e-10,
+        "buffer_margin_lower": -6.718073393206031e-08,
+        "pauli_factor_upper": 180.9309260463783,
+        "source_file": "trial017_attempt001.npz",
+        "source_sha256": "20daff974e134aeae665b11c871bc80a23f1f39581f8efe580825ab687666a36",
+        "elapsed_seconds": 0.022931100000278093,
+        "arithmetic_assumption": "IEEE-754 binary64 basic operations and sqrt; outward nextafter; no BLAS in interval residual reconstruction",
+        "guarantee": "Membership in the declared structure at certified_strength only; no global optimality claim",
+        "checkpoint": "trial017_attempt001.npz"
+      },
+      "trial": 17
+    },
+    {
+      "trial": 18,
+      "trial_strength": 0.9411722859465241,
+      "exclusion": {
+        "status": "certified_outside",
+        "target": {
+          "n": 5,
+          "state": "Cluster",
+          "noise": "global_white",
+          "strength": 0.9411722859465241,
+          "excitations": 2,
+          "alpha": 0.5,
+          "white_floor": 0.0
+        },
+        "structure_kind": "FSEP",
+        "witness_type": "npt",
+        "numerical_min_pt_eigenvalue": -2.22309090902273e-06,
+        "witnesses": [
+          {
+            "cut": [
+              0
+            ],
+            "expectation_upper": -2.2230909088370803e-06,
+            "vector_real": [
+              0.17677669529663703,
+              0.17677669529663598,
+              0.17677669529663664,
+              -0.1767766952966367,
+              0.17677669529663662,
+              0.17677669529663664,
+              -0.17677669529663664,
+              0.17677669529663667,
+              -0.17677669529663714,
+              -0.17677669529663717,
+              -0.17677669529663712,
+              0.17677669529663714,
+              0.17677669529663712,
+              0.17677669529663712,
+              -0.17677669529663714,
+              0.17677669529663717,
+              -0.17677669529663717,
+              -0.17677669529663717,
+              -0.17677669529663714,
+              0.17677669529663717,
+              -0.1767766952966372,
+              -0.17677669529663717,
+              0.17677669529663714,
+              -0.17677669529663714,
+              -0.17677669529663714,
+              -0.17677669529663714,
+              -0.17677669529663714,
+              0.17677669529663714,
+              0.17677669529663714,
+              0.17677669529663714,
+              -0.17677669529663714,
+              0.1767766952966371
+            ],
+            "vector_imag": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "interpretation": "NPT excludes the named class only; it is not a GME certificate for BSEP"
+      },
+      "status": "certified_outside"
+    },
+    {
+      "trial_strength": 0.941187236645287,
+      "buffer": 0.0,
+      "fit_seed": 4187148518,
+      "restart": 0,
+      "fit": {
+        "residual_extrapolated_target": 6.876935034382332e-10,
+        "status": "numerical_fit",
+        "seed": 4187148518,
+        "initialization": "warm start",
+        "k_requested": 16,
+        "k_actual": 16,
+        "k_effective_seed_weights": 13.167290407187243,
+        "symmetry": true,
+        "adam_steps": 2500,
+        "lbfgs_steps": 50,
+        "elapsed_seconds": 0.13296420000551734,
+        "block_jit_compile_seconds": 0.0,
+        "history": [
+          {
+            "method": "Adam",
+            "step": 50,
+            "phase": 0,
+            "residual": 1.4711310470710234e-05
+          },
+          {
+            "method": "Adam",
+            "step": 100,
+            "phase": 0,
+            "residual": 1.4711310470710234e-05
+          },
+          {
+            "method": "Adam",
+            "step": 150,
+            "phase": 0,
+            "residual": 1.4711310470710234e-05
+          },
+          {
+            "method": "Adam",
+            "step": 200,
+            "phase": 0,
+            "residual": 1.274920375531573e-05
+          },
+          {
+            "method": "Adam",
+            "step": 250,
+            "phase": 0,
+            "residual": 1.0565712591503962e-05
+          },
+          {
+            "method": "Adam",
+            "step": 300,
+            "phase": 0,
+            "residual": 8.973604095703358e-06
+          },
+          {
+            "method": "Adam",
+            "step": 350,
+            "phase": 0,
+            "residual": 7.773872605608315e-06
+          },
+          {
+            "method": "Adam",
+            "step": 400,
+            "phase": 0,
+            "residual": 6.851930200080415e-06
+          },
+          {
+            "method": "Adam",
+            "step": 450,
+            "phase": 0,
+            "residual": 6.134790819735252e-06
+          },
+          {
+            "method": "Adam",
+            "step": 500,
+            "phase": 0,
+            "residual": 5.57324076380364e-06
+          },
+          {
+            "method": "Adam",
+            "step": 550,
+            "phase": 0,
+            "residual": 5.132788196080485e-06
+          },
+          {
+            "method": "Adam",
+            "step": 600,
+            "phase": 0,
+            "residual": 4.78851703976644e-06
+          },
+          {
+            "method": "Adam",
+            "step": 650,
+            "phase": 0,
+            "residual": 4.521926767692551e-06
+          },
+          {
+            "method": "Adam",
+            "step": 700,
+            "phase": 0,
+            "residual": 4.318867894089829e-06
+          },
+          {
+            "method": "Adam",
+            "step": 750,
+            "phase": 0,
+            "residual": 4.1681112102182556e-06
+          },
+          {
+            "method": "Adam",
+            "step": 800,
+            "phase": 0,
+            "residual": 4.060292194322515e-06
+          },
+          {
+            "method": "Adam",
+            "step": 850,
+            "phase": 0,
+            "residual": 3.9870805083407736e-06
+          },
+          {
+            "method": "Adam",
+            "step": 900,
+            "phase": 0,
+            "residual": 3.9404915811047895e-06
+          },
+          {
+            "method": "Adam",
+            "step": 950,
+            "phase": 0,
+            "residual": 3.9123087423647e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1000,
+            "phase": 0,
+            "residual": 3.893633659036602e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1050,
+            "phase": 1,
+            "residual": 3.89329125065446e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1100,
+            "phase": 1,
+            "residual": 1.9495960517489754e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1150,
+            "phase": 1,
+            "residual": 1.0380769898551483e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1200,
+            "phase": 1,
+            "residual": 8.073480158876339e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1250,
+            "phase": 1,
+            "residual": 6.615352268488807e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1300,
+            "phase": 1,
+            "residual": 5.567119013836197e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1350,
+            "phase": 1,
+            "residual": 4.781468509873367e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1400,
+            "phase": 1,
+            "residual": 4.177903475047676e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1450,
+            "phase": 1,
+            "residual": 3.7074402088200754e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1500,
+            "phase": 1,
+            "residual": 3.3380040056687776e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1550,
+            "phase": 1,
+            "residual": 3.0474414402501957e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1600,
+            "phase": 1,
+            "residual": 2.8198122085773523e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1650,
+            "phase": 1,
+            "residual": 2.643245275123559e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1700,
+            "phase": 1,
+            "residual": 2.508599860496876e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1750,
+            "phase": 1,
+            "residual": 2.408562560616106e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1800,
+            "phase": 1,
+            "residual": 2.336987854264784e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1850,
+            "phase": 1,
+            "residual": 2.2883769519551898e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1900,
+            "phase": 1,
+            "residual": 2.2574403433976864e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1950,
+            "phase": 1,
+            "residual": 2.2387254990842628e-07
+          },
+          {
+            "method": "Adam",
+            "step": 2000,
+            "phase": 1,
+            "residual": 2.2263241301433322e-07
+          },
+          {
+            "method": "Adam",
+            "step": 2050,
+            "phase": 2,
+            "residual": 2.2260967477829147e-07
+          },
+          {
+            "method": "Adam",
+            "step": 2100,
+            "phase": 2,
+            "residual": 1.4103467567068802e-07
+          },
+          {
+            "method": "Adam",
+            "step": 2150,
+            "phase": 2,
+            "residual": 2.4207372901742785e-08
+          },
+          {
+            "method": "Adam",
+            "step": 2200,
+            "phase": 2,
+            "residual": 1.0309504483003672e-08
+          },
+          {
+            "method": "Adam",
+            "step": 2250,
+            "phase": 2,
+            "residual": 5.6436265120997515e-09
+          },
+          {
+            "method": "Adam",
+            "step": 2300,
+            "phase": 2,
+            "residual": 3.45216804089374e-09
+          },
+          {
+            "method": "Adam",
+            "step": 2350,
+            "phase": 2,
+            "residual": 2.4194081863092645e-09
+          },
+          {
+            "method": "Adam",
+            "step": 2400,
+            "phase": 2,
+            "residual": 1.946604120349995e-09
+          },
+          {
+            "method": "Adam",
+            "step": 2450,
+            "phase": 2,
+            "residual": 1.751708902066742e-09
+          },
+          {
+            "method": "Adam",
+            "step": 2500,
+            "phase": 2,
+            "residual": 1.6805075584798452e-09
+          },
+          {
+            "method": "L-BFGS",
+            "step": 50,
+            "residual": 6.882567781001968e-10
+          }
+        ]
+      },
+      "checkpoint": "trial019_attempt001.npz",
+      "certificate": {
+        "status": "certified",
+        "target": {
+          "n": 5,
+          "state": "Cluster",
+          "noise": "global_white",
+          "strength": 0.941187236645287,
+          "excitations": 2,
+          "alpha": 0.5,
+          "white_floor": 0.0
+        },
+        "structure": {
+          "n": 5,
+          "kind": "FSEP",
+          "value": null,
+          "rule": "convex hull of single-qubit product states",
+          "partitions": [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ]
+          ]
+        },
+        "trial_strength": 0.941187236645287,
+        "certified_strength": 0.9411872439630794,
+        "certifies_trial_point": false,
+        "certificate_type": "global-white residual shrink to a noisier path point",
+        "buffer": 0.0,
+        "buffer_residual_upper": 6.876948119603577e-10,
+        "original_residual_upper": 6.876947973614022e-10,
+        "buffer_margin_lower": -1.2442525916527756e-07,
+        "pauli_factor_upper": 180.9309260463783,
+        "source_file": "trial019_attempt001.npz",
+        "source_sha256": "53086d791deb291e1f0ff765f993066510b0a1c895e55d8281f0f146b986b1cf",
+        "elapsed_seconds": 0.025809600003412925,
+        "arithmetic_assumption": "IEEE-754 binary64 basic operations and sqrt; outward nextafter; no BLAS in interval residual reconstruction",
+        "guarantee": "Membership in the declared structure at certified_strength only; no global optimality claim",
+        "checkpoint": "trial019_attempt001.npz"
+      },
+      "trial": 19
+    },
+    {
+      "trial_strength": 0.9411865657078898,
+      "buffer": 0.0,
+      "fit_seed": 73466874,
+      "restart": 0,
+      "fit": {
+        "residual_extrapolated_target": 5.916156609391722e-10,
+        "status": "numerical_fit",
+        "seed": 73466874,
+        "initialization": "warm start",
+        "k_requested": 16,
+        "k_actual": 16,
+        "k_effective_seed_weights": 13.167485967973835,
+        "symmetry": true,
+        "adam_steps": 2500,
+        "lbfgs_steps": 400,
+        "elapsed_seconds": 0.11982720000378322,
+        "block_jit_compile_seconds": 0.0,
+        "history": [
+          {
+            "method": "Adam",
+            "step": 50,
+            "phase": 0,
+            "residual": 6.603178715562485e-07
+          },
+          {
+            "method": "Adam",
+            "step": 100,
+            "phase": 0,
+            "residual": 6.603178715562485e-07
+          },
+          {
+            "method": "Adam",
+            "step": 150,
+            "phase": 0,
+            "residual": 6.603178715562485e-07
+          },
+          {
+            "method": "Adam",
+            "step": 200,
+            "phase": 0,
+            "residual": 6.603178715562485e-07
+          },
+          {
+            "method": "Adam",
+            "step": 250,
+            "phase": 0,
+            "residual": 6.603178715562485e-07
+          },
+          {
+            "method": "Adam",
+            "step": 300,
+            "phase": 0,
+            "residual": 6.603178715562485e-07
+          },
+          {
+            "method": "Adam",
+            "step": 350,
+            "phase": 0,
+            "residual": 6.603178715562485e-07
+          },
+          {
+            "method": "Adam",
+            "step": 400,
+            "phase": 0,
+            "residual": 6.603178715562485e-07
+          },
+          {
+            "method": "Adam",
+            "step": 450,
+            "phase": 0,
+            "residual": 6.603178715562485e-07
+          },
+          {
+            "method": "Adam",
+            "step": 500,
+            "phase": 0,
+            "residual": 6.603178715562485e-07
+          },
+          {
+            "method": "Adam",
+            "step": 550,
+            "phase": 0,
+            "residual": 6.603178715562485e-07
+          },
+          {
+            "method": "Adam",
+            "step": 600,
+            "phase": 0,
+            "residual": 6.603178715562485e-07
+          },
+          {
+            "method": "Adam",
+            "step": 650,
+            "phase": 0,
+            "residual": 6.603178715562485e-07
+          },
+          {
+            "method": "Adam",
+            "step": 700,
+            "phase": 0,
+            "residual": 6.603178715562485e-07
+          },
+          {
+            "method": "Adam",
+            "step": 750,
+            "phase": 0,
+            "residual": 6.603178715562485e-07
+          },
+          {
+            "method": "Adam",
+            "step": 800,
+            "phase": 0,
+            "residual": 6.603178715562485e-07
+          },
+          {
+            "method": "Adam",
+            "step": 850,
+            "phase": 0,
+            "residual": 6.603178715562485e-07
+          },
+          {
+            "method": "Adam",
+            "step": 900,
+            "phase": 0,
+            "residual": 6.603178715562485e-07
+          },
+          {
+            "method": "Adam",
+            "step": 950,
+            "phase": 0,
+            "residual": 6.603178715562485e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1000,
+            "phase": 0,
+            "residual": 6.603178715562485e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1050,
+            "phase": 1,
+            "residual": 6.603178715562485e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1100,
+            "phase": 1,
+            "residual": 6.603178715562485e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1150,
+            "phase": 1,
+            "residual": 6.603178715562485e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1200,
+            "phase": 1,
+            "residual": 6.603178715562485e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1250,
+            "phase": 1,
+            "residual": 6.603178715562485e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1300,
+            "phase": 1,
+            "residual": 6.603178715562485e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1350,
+            "phase": 1,
+            "residual": 6.603178715562485e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1400,
+            "phase": 1,
+            "residual": 6.603178715562485e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1450,
+            "phase": 1,
+            "residual": 6.603178715562485e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1500,
+            "phase": 1,
+            "residual": 6.603178715562485e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1550,
+            "phase": 1,
+            "residual": 6.603178715562485e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1600,
+            "phase": 1,
+            "residual": 6.603178715562485e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1650,
+            "phase": 1,
+            "residual": 6.603178715562485e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1700,
+            "phase": 1,
+            "residual": 6.603178715562485e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1750,
+            "phase": 1,
+            "residual": 6.603178715562485e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1800,
+            "phase": 1,
+            "residual": 6.603178715562485e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1850,
+            "phase": 1,
+            "residual": 6.603178715562485e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1900,
+            "phase": 1,
+            "residual": 6.603178715562485e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1950,
+            "phase": 1,
+            "residual": 6.603178715562485e-07
+          },
+          {
+            "method": "Adam",
+            "step": 2000,
+            "phase": 1,
+            "residual": 6.603178715562485e-07
+          },
+          {
+            "method": "Adam",
+            "step": 2050,
+            "phase": 2,
+            "residual": 6.603178715562485e-07
+          },
+          {
+            "method": "Adam",
+            "step": 2100,
+            "phase": 2,
+            "residual": 3.68614751225576e-07
+          },
+          {
+            "method": "Adam",
+            "step": 2150,
+            "phase": 2,
+            "residual": 2.8776888244132053e-07
+          },
+          {
+            "method": "Adam",
+            "step": 2200,
+            "phase": 2,
+            "residual": 2.563314240844428e-07
+          },
+          {
+            "method": "Adam",
+            "step": 2250,
+            "phase": 2,
+            "residual": 2.3400852895900964e-07
+          },
+          {
+            "method": "Adam",
+            "step": 2300,
+            "phase": 2,
+            "residual": 2.1864360691638516e-07
+          },
+          {
+            "method": "Adam",
+            "step": 2350,
+            "phase": 2,
+            "residual": 2.0873699668655118e-07
+          },
+          {
+            "method": "Adam",
+            "step": 2400,
+            "phase": 2,
+            "residual": 2.0304098500005352e-07
+          },
+          {
+            "method": "Adam",
+            "step": 2450,
+            "phase": 2,
+            "residual": 2.0034935445878087e-07
+          },
+          {
+            "method": "Adam",
+            "step": 2500,
+            "phase": 2,
+            "residual": 1.992989358538499e-07
+          },
+          {
+            "method": "L-BFGS",
+            "step": 50,
+            "residual": 4.723792624749262e-08
+          },
+          {
+            "method": "L-BFGS",
+            "step": 100,
+            "residual": 2.5397533144522618e-08
+          },
+          {
+            "method": "L-BFGS",
+            "step": 150,
+            "residual": 1.3659087234402706e-08
+          },
+          {
+            "method": "L-BFGS",
+            "step": 200,
+            "residual": 3.0297745437061777e-09
+          },
+          {
+            "method": "L-BFGS",
+            "step": 250,
+            "residual": 1.6819863175276823e-09
+          },
+          {
+            "method": "L-BFGS",
+            "step": 300,
+            "residual": 1.399971545668203e-09
+          },
+          {
+            "method": "L-BFGS",
+            "step": 350,
+            "residual": 1.0384147062397691e-09
+          },
+          {
+            "method": "L-BFGS",
+            "step": 400,
+            "residual": 6.080628474790043e-10
+          }
+        ]
+      },
+      "checkpoint": "trial020_attempt001.npz",
+      "certificate": {
+        "status": "certified",
+        "target": {
+          "n": 5,
+          "state": "Cluster",
+          "noise": "global_white",
+          "strength": 0.9411865657078898,
+          "excitations": 2,
+          "alpha": 0.5,
+          "white_floor": 0.0
+        },
+        "structure": {
+          "n": 5,
+          "kind": "FSEP",
+          "value": null,
+          "rule": "convex hull of single-qubit product states",
+          "partitions": [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ]
+          ]
+        },
+        "trial_strength": 0.9411865657078898,
+        "certified_strength": 0.9411865720033905,
+        "certifies_trial_point": false,
+        "certificate_type": "global-white residual shrink to a noisier path point",
+        "buffer": 0.0,
+        "buffer_residual_upper": 5.916174574242139e-10,
+        "original_residual_upper": 5.916174385222481e-10,
+        "buffer_margin_lower": -1.0704189443696683e-07,
+        "pauli_factor_upper": 180.9309260463783,
+        "source_file": "trial020_attempt001.npz",
+        "source_sha256": "b8da870abfb2c76d34f61dc52346edcae94217c2901427d290bff0f7453548b2",
+        "elapsed_seconds": 0.020719799998914823,
+        "arithmetic_assumption": "IEEE-754 binary64 basic operations and sqrt; outward nextafter; no BLAS in interval residual reconstruction",
+        "guarantee": "Membership in the declared structure at certified_strength only; no global optimality claim",
+        "checkpoint": "trial020_attempt001.npz"
+      },
+      "trial": 20
+    },
+    {
+      "trial_strength": 0.9411794289749573,
+      "buffer": 0.0,
+      "fit_seed": 2000690099,
+      "restart": 0,
+      "fit": {
+        "residual_extrapolated_target": 8.120870726212584e-10,
+        "status": "numerical_fit",
+        "seed": 2000690099,
+        "initialization": "warm start",
+        "k_requested": 16,
+        "k_actual": 16,
+        "k_effective_seed_weights": 13.200958583010575,
+        "symmetry": true,
+        "adam_steps": 2500,
+        "lbfgs_steps": 500,
+        "elapsed_seconds": 0.10266030000639148,
+        "block_jit_compile_seconds": 0.0,
+        "history": [
+          {
+            "method": "Adam",
+            "step": 50,
+            "phase": 0,
+            "residual": 7.024401338771276e-06
+          },
+          {
+            "method": "Adam",
+            "step": 100,
+            "phase": 0,
+            "residual": 7.024401338771276e-06
+          },
+          {
+            "method": "Adam",
+            "step": 150,
+            "phase": 0,
+            "residual": 7.024401338771276e-06
+          },
+          {
+            "method": "Adam",
+            "step": 200,
+            "phase": 0,
+            "residual": 7.024401338771276e-06
+          },
+          {
+            "method": "Adam",
+            "step": 250,
+            "phase": 0,
+            "residual": 7.024401338771276e-06
+          },
+          {
+            "method": "Adam",
+            "step": 300,
+            "phase": 0,
+            "residual": 7.024401338771276e-06
+          },
+          {
+            "method": "Adam",
+            "step": 350,
+            "phase": 0,
+            "residual": 7.024401338771276e-06
+          },
+          {
+            "method": "Adam",
+            "step": 400,
+            "phase": 0,
+            "residual": 7.024401338771276e-06
+          },
+          {
+            "method": "Adam",
+            "step": 450,
+            "phase": 0,
+            "residual": 7.024401338771276e-06
+          },
+          {
+            "method": "Adam",
+            "step": 500,
+            "phase": 0,
+            "residual": 7.024401338771276e-06
+          },
+          {
+            "method": "Adam",
+            "step": 550,
+            "phase": 0,
+            "residual": 7.024401338771276e-06
+          },
+          {
+            "method": "Adam",
+            "step": 600,
+            "phase": 0,
+            "residual": 6.823337892224973e-06
+          },
+          {
+            "method": "Adam",
+            "step": 650,
+            "phase": 0,
+            "residual": 6.57167635639903e-06
+          },
+          {
+            "method": "Adam",
+            "step": 700,
+            "phase": 0,
+            "residual": 6.378314986583538e-06
+          },
+          {
+            "method": "Adam",
+            "step": 750,
+            "phase": 0,
+            "residual": 6.233723830885374e-06
+          },
+          {
+            "method": "Adam",
+            "step": 800,
+            "phase": 0,
+            "residual": 6.1297281859583416e-06
+          },
+          {
+            "method": "Adam",
+            "step": 850,
+            "phase": 0,
+            "residual": 6.058814933735842e-06
+          },
+          {
+            "method": "Adam",
+            "step": 900,
+            "phase": 0,
+            "residual": 6.013556195074031e-06
+          },
+          {
+            "method": "Adam",
+            "step": 950,
+            "phase": 0,
+            "residual": 5.986125882094286e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1000,
+            "phase": 0,
+            "residual": 5.96792770614519e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1050,
+            "phase": 1,
+            "residual": 5.967593888047362e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1100,
+            "phase": 1,
+            "residual": 3.3510038575261837e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1150,
+            "phase": 1,
+            "residual": 2.8008304900021127e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1200,
+            "phase": 1,
+            "residual": 2.643779001272899e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1250,
+            "phase": 1,
+            "residual": 2.5241753745599986e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1300,
+            "phase": 1,
+            "residual": 2.4268288940258597e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1350,
+            "phase": 1,
+            "residual": 2.34605166726875e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1400,
+            "phase": 1,
+            "residual": 2.278418544978753e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1450,
+            "phase": 1,
+            "residual": 2.221563514475133e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1500,
+            "phase": 1,
+            "residual": 2.1737856574986396e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1550,
+            "phase": 1,
+            "residual": 2.1338423822787653e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1600,
+            "phase": 1,
+            "residual": 2.1008024650308326e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1650,
+            "phase": 1,
+            "residual": 2.073931719271036e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1700,
+            "phase": 1,
+            "residual": 2.0526040544319747e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1750,
+            "phase": 1,
+            "residual": 2.036232949702533e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1800,
+            "phase": 1,
+            "residual": 2.0242182552046163e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1850,
+            "phase": 1,
+            "residual": 2.015903887222699e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1900,
+            "phase": 1,
+            "residual": 2.010543535239554e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1950,
+            "phase": 1,
+            "residual": 2.007273635903307e-06
+          },
+          {
+            "method": "Adam",
+            "step": 2000,
+            "phase": 1,
+            "residual": 2.0050954159423246e-06
+          },
+          {
+            "method": "Adam",
+            "step": 2050,
+            "phase": 2,
+            "residual": 2.0050553954490627e-06
+          },
+          {
+            "method": "Adam",
+            "step": 2100,
+            "phase": 2,
+            "residual": 1.812031444494189e-06
+          },
+          {
+            "method": "Adam",
+            "step": 2150,
+            "phase": 2,
+            "residual": 1.7740828999062926e-06
+          },
+          {
+            "method": "Adam",
+            "step": 2200,
+            "phase": 2,
+            "residual": 1.7449995797304269e-06
+          },
+          {
+            "method": "Adam",
+            "step": 2250,
+            "phase": 2,
+            "residual": 1.7200335755181965e-06
+          },
+          {
+            "method": "Adam",
+            "step": 2300,
+            "phase": 2,
+            "residual": 1.7002744449256928e-06
+          },
+          {
+            "method": "Adam",
+            "step": 2350,
+            "phase": 2,
+            "residual": 1.6862136881489297e-06
+          },
+          {
+            "method": "Adam",
+            "step": 2400,
+            "phase": 2,
+            "residual": 1.6776000350675999e-06
+          },
+          {
+            "method": "Adam",
+            "step": 2450,
+            "phase": 2,
+            "residual": 1.6733827065466417e-06
+          },
+          {
+            "method": "Adam",
+            "step": 2500,
+            "phase": 2,
+            "residual": 1.671709394724985e-06
+          },
+          {
+            "method": "L-BFGS",
+            "step": 50,
+            "residual": 7.27166667237764e-07
+          },
+          {
+            "method": "L-BFGS",
+            "step": 100,
+            "residual": 2.0978688641373905e-07
+          },
+          {
+            "method": "L-BFGS",
+            "step": 150,
+            "residual": 1.0570501976399818e-07
+          },
+          {
+            "method": "L-BFGS",
+            "step": 200,
+            "residual": 4.714800190900191e-08
+          },
+          {
+            "method": "L-BFGS",
+            "step": 250,
+            "residual": 8.84196152958926e-09
+          },
+          {
+            "method": "L-BFGS",
+            "step": 300,
+            "residual": 4.0371237163048356e-09
+          },
+          {
+            "method": "L-BFGS",
+            "step": 350,
+            "residual": 2.2472116879178532e-09
+          },
+          {
+            "method": "L-BFGS",
+            "step": 400,
+            "residual": 1.3193413495416087e-09
+          },
+          {
+            "method": "L-BFGS",
+            "step": 450,
+            "residual": 1.248348189074646e-09
+          },
+          {
+            "method": "L-BFGS",
+            "step": 500,
+            "residual": 8.213965607490433e-10
+          }
+        ]
+      },
+      "checkpoint": "trial021_attempt001.npz",
+      "certificate": {
+        "status": "certified",
+        "target": {
+          "n": 5,
+          "state": "Cluster",
+          "noise": "global_white",
+          "strength": 0.9411794289749573,
+          "excitations": 2,
+          "alpha": 0.5,
+          "white_floor": 0.0
+        },
+        "structure": {
+          "n": 5,
+          "kind": "FSEP",
+          "value": null,
+          "rule": "convex hull of single-qubit product states",
+          "partitions": [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ]
+          ]
+        },
+        "trial_strength": 0.9411794289749573,
+        "certified_strength": 0.9411794376175766,
+        "certifies_trial_point": false,
+        "certificate_type": "global-white residual shrink to a noisier path point",
+        "buffer": 0.0,
+        "buffer_residual_upper": 8.120885867109869e-10,
+        "original_residual_upper": 8.120885684165707e-10,
+        "buffer_margin_lower": -1.469319400253135e-07,
+        "pauli_factor_upper": 180.9309260463783,
+        "source_file": "trial021_attempt001.npz",
+        "source_sha256": "2fca8ff5f0a10c801396a278e0ffb8bb24ac36265bd2bbe311af843d809e9347",
+        "elapsed_seconds": 0.021390099995187484,
+        "arithmetic_assumption": "IEEE-754 binary64 basic operations and sqrt; outward nextafter; no BLAS in interval residual reconstruction",
+        "guarantee": "Membership in the declared structure at certified_strength only; no global optimality claim",
+        "checkpoint": "trial021_attempt001.npz"
+      },
+      "trial": 21
+    },
+    {
+      "trial": 22,
+      "trial_strength": 0.9411758617820504,
+      "exclusion": {
+        "status": "certified_outside",
+        "target": {
+          "n": 5,
+          "state": "Cluster",
+          "noise": "global_white",
+          "strength": 0.9411758617820504,
+          "excitations": 2,
+          "alpha": 0.5,
+          "white_floor": 0.0
+        },
+        "structure_kind": "FSEP",
+        "witness_type": "npt",
+        "numerical_min_pt_eigenvalue": -3.2342828569388013e-07,
+        "witnesses": [
+          {
+            "cut": [
+              0
+            ],
+            "expectation_upper": -3.2342828553484805e-07,
+            "vector_real": [
+              0.17677669529663698,
+              0.17677669529663675,
+              0.1767766952966372,
+              -0.17677669529663648,
+              0.17677669529663645,
+              0.17677669529663645,
+              -0.17677669529663645,
+              0.17677669529663653,
+              -0.17677669529663678,
+              -0.17677669529663684,
+              -0.17677669529663684,
+              0.17677669529663687,
+              0.17677669529663687,
+              0.17677669529663687,
+              -0.1767766952966368,
+              0.17677669529663684,
+              -0.1767766952966368,
+              -0.1767766952966368,
+              -0.1767766952966368,
+              0.17677669529663678,
+              -0.1767766952966368,
+              -0.17677669529663678,
+              0.17677669529663684,
+              -0.1767766952966368,
+              -0.17677669529663684,
+              -0.17677669529663684,
+              -0.17677669529663684,
+              0.1767766952966368,
+              0.17677669529663684,
+              0.1767766952966368,
+              -0.17677669529663684,
+              0.17677669529663684
+            ],
+            "vector_imag": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "interpretation": "NPT excludes the named class only; it is not a GME certificate for BSEP"
+      },
+      "status": "certified_outside"
+    },
+    {
+      "trial_strength": 0.9411776496998134,
+      "buffer": 0.0,
+      "fit_seed": 338354279,
+      "restart": 0,
+      "fit": {
+        "residual_extrapolated_target": 5.918689636302205e-10,
+        "status": "numerical_fit",
+        "seed": 338354279,
+        "initialization": "warm start",
+        "k_requested": 16,
+        "k_actual": 16,
+        "k_effective_seed_weights": 13.204037493574438,
+        "symmetry": true,
+        "adam_steps": 2500,
+        "lbfgs_steps": 550,
+        "elapsed_seconds": 0.1027481000055559,
+        "block_jit_compile_seconds": 0.0,
+        "history": [
+          {
+            "method": "Adam",
+            "step": 50,
+            "phase": 0,
+            "residual": 1.7513008645694512e-06
+          },
+          {
+            "method": "Adam",
+            "step": 100,
+            "phase": 0,
+            "residual": 1.7513008645694512e-06
+          },
+          {
+            "method": "Adam",
+            "step": 150,
+            "phase": 0,
+            "residual": 1.7513008645694512e-06
+          },
+          {
+            "method": "Adam",
+            "step": 200,
+            "phase": 0,
+            "residual": 1.7513008645694512e-06
+          },
+          {
+            "method": "Adam",
+            "step": 250,
+            "phase": 0,
+            "residual": 1.7513008645694512e-06
+          },
+          {
+            "method": "Adam",
+            "step": 300,
+            "phase": 0,
+            "residual": 1.7513008645694512e-06
+          },
+          {
+            "method": "Adam",
+            "step": 350,
+            "phase": 0,
+            "residual": 1.7513008645694512e-06
+          },
+          {
+            "method": "Adam",
+            "step": 400,
+            "phase": 0,
+            "residual": 1.7513008645694512e-06
+          },
+          {
+            "method": "Adam",
+            "step": 450,
+            "phase": 0,
+            "residual": 1.7513008645694512e-06
+          },
+          {
+            "method": "Adam",
+            "step": 500,
+            "phase": 0,
+            "residual": 1.7513008645694512e-06
+          },
+          {
+            "method": "Adam",
+            "step": 550,
+            "phase": 0,
+            "residual": 1.7513008645694512e-06
+          },
+          {
+            "method": "Adam",
+            "step": 600,
+            "phase": 0,
+            "residual": 1.7513008645694512e-06
+          },
+          {
+            "method": "Adam",
+            "step": 650,
+            "phase": 0,
+            "residual": 1.7513008645694512e-06
+          },
+          {
+            "method": "Adam",
+            "step": 700,
+            "phase": 0,
+            "residual": 1.7513008645694512e-06
+          },
+          {
+            "method": "Adam",
+            "step": 750,
+            "phase": 0,
+            "residual": 1.7513008645694512e-06
+          },
+          {
+            "method": "Adam",
+            "step": 800,
+            "phase": 0,
+            "residual": 1.7513008645694512e-06
+          },
+          {
+            "method": "Adam",
+            "step": 850,
+            "phase": 0,
+            "residual": 1.7513008645694512e-06
+          },
+          {
+            "method": "Adam",
+            "step": 900,
+            "phase": 0,
+            "residual": 1.7513008645694512e-06
+          },
+          {
+            "method": "Adam",
+            "step": 950,
+            "phase": 0,
+            "residual": 1.7513008645694512e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1000,
+            "phase": 0,
+            "residual": 1.7513008645694512e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1050,
+            "phase": 1,
+            "residual": 1.7513008645694512e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1100,
+            "phase": 1,
+            "residual": 1.7513008645694512e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1150,
+            "phase": 1,
+            "residual": 1.7513008645694512e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1200,
+            "phase": 1,
+            "residual": 1.7513008645694512e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1250,
+            "phase": 1,
+            "residual": 1.7513008645694512e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1300,
+            "phase": 1,
+            "residual": 1.7513008645694512e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1350,
+            "phase": 1,
+            "residual": 1.7513008645694512e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1400,
+            "phase": 1,
+            "residual": 1.7513008645694512e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1450,
+            "phase": 1,
+            "residual": 1.7513008645694512e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1500,
+            "phase": 1,
+            "residual": 1.7513008645694512e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1550,
+            "phase": 1,
+            "residual": 1.7513008645694512e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1600,
+            "phase": 1,
+            "residual": 1.7513008645694512e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1650,
+            "phase": 1,
+            "residual": 1.7513008645694512e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1700,
+            "phase": 1,
+            "residual": 1.7513008645694512e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1750,
+            "phase": 1,
+            "residual": 1.7513008645694512e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1800,
+            "phase": 1,
+            "residual": 1.7513008645694512e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1850,
+            "phase": 1,
+            "residual": 1.7513008645694512e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1900,
+            "phase": 1,
+            "residual": 1.7513008645694512e-06
+          },
+          {
+            "method": "Adam",
+            "step": 1950,
+            "phase": 1,
+            "residual": 1.7513008645694512e-06
+          },
+          {
+            "method": "Adam",
+            "step": 2000,
+            "phase": 1,
+            "residual": 1.7513008645694512e-06
+          },
+          {
+            "method": "Adam",
+            "step": 2050,
+            "phase": 2,
+            "residual": 1.7513008645694512e-06
+          },
+          {
+            "method": "Adam",
+            "step": 2100,
+            "phase": 2,
+            "residual": 1.437959104187002e-06
+          },
+          {
+            "method": "Adam",
+            "step": 2150,
+            "phase": 2,
+            "residual": 1.4040115181750075e-06
+          },
+          {
+            "method": "Adam",
+            "step": 2200,
+            "phase": 2,
+            "residual": 1.38464849672587e-06
+          },
+          {
+            "method": "Adam",
+            "step": 2250,
+            "phase": 2,
+            "residual": 1.3686041156105504e-06
+          },
+          {
+            "method": "Adam",
+            "step": 2300,
+            "phase": 2,
+            "residual": 1.3561991694030713e-06
+          },
+          {
+            "method": "Adam",
+            "step": 2350,
+            "phase": 2,
+            "residual": 1.3475021943617205e-06
+          },
+          {
+            "method": "Adam",
+            "step": 2400,
+            "phase": 2,
+            "residual": 1.3422207472757783e-06
+          },
+          {
+            "method": "Adam",
+            "step": 2450,
+            "phase": 2,
+            "residual": 1.3396466287982197e-06
+          },
+          {
+            "method": "Adam",
+            "step": 2500,
+            "phase": 2,
+            "residual": 1.3386273456676707e-06
+          },
+          {
+            "method": "L-BFGS",
+            "step": 50,
+            "residual": 6.36229314771183e-07
+          },
+          {
+            "method": "L-BFGS",
+            "step": 100,
+            "residual": 2.0189331380417447e-07
+          },
+          {
+            "method": "L-BFGS",
+            "step": 150,
+            "residual": 6.277149747791e-08
+          },
+          {
+            "method": "L-BFGS",
+            "step": 200,
+            "residual": 4.6904275688046914e-08
+          },
+          {
+            "method": "L-BFGS",
+            "step": 250,
+            "residual": 9.969472183786484e-09
+          },
+          {
+            "method": "L-BFGS",
+            "step": 300,
+            "residual": 5.065195302885408e-09
+          },
+          {
+            "method": "L-BFGS",
+            "step": 350,
+            "residual": 3.6192431513710893e-09
+          },
+          {
+            "method": "L-BFGS",
+            "step": 400,
+            "residual": 2.333445227913451e-09
+          },
+          {
+            "method": "L-BFGS",
+            "step": 450,
+            "residual": 1.8364096253672868e-09
+          },
+          {
+            "method": "L-BFGS",
+            "step": 500,
+            "residual": 1.170171974136347e-09
+          },
+          {
+            "method": "L-BFGS",
+            "step": 550,
+            "residual": 5.981314250305704e-10
+          }
+        ]
+      },
+      "checkpoint": "trial023_attempt001.npz",
+      "certificate": {
+        "status": "certified",
+        "target": {
+          "n": 5,
+          "state": "Cluster",
+          "noise": "global_white",
+          "strength": 0.9411776496998134,
+          "excitations": 2,
+          "alpha": 0.5,
+          "white_floor": 0.0
+        },
+        "structure": {
+          "n": 5,
+          "kind": "FSEP",
+          "value": null,
+          "rule": "convex hull of single-qubit product states",
+          "partitions": [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ]
+          ]
+        },
+        "trial_strength": 0.9411776496998134,
+        "certified_strength": 0.9411776559989641,
+        "certifies_trial_point": false,
+        "certificate_type": "global-white residual shrink to a noisier path point",
+        "buffer": 0.0,
+        "buffer_residual_upper": 5.91870732476856e-10,
+        "original_residual_upper": 5.918707135843194e-10,
+        "buffer_margin_lower": -1.0708771972678579e-07,
+        "pauli_factor_upper": 180.9309260463783,
+        "source_file": "trial023_attempt001.npz",
+        "source_sha256": "4ffcc31039bb114d9069169951e2f2bcdf9d968107f00df0ed27e7f06f31226e",
+        "elapsed_seconds": 0.021511599989025854,
+        "arithmetic_assumption": "IEEE-754 binary64 basic operations and sqrt; outward nextafter; no BLAS in interval residual reconstruction",
+        "guarantee": "Membership in the declared structure at certified_strength only; no global optimality claim",
+        "checkpoint": "trial023_attempt001.npz"
+      },
+      "trial": 23
+    },
+    {
+      "trial": 24,
+      "trial_strength": 0.9411761759397065,
+      "exclusion": {
+        "status": "certified_outside",
+        "target": {
+          "n": 5,
+          "state": "Cluster",
+          "noise": "global_white",
+          "strength": 0.9411761759397065,
+          "excitations": 2,
+          "alpha": 0.5,
+          "white_floor": 0.0
+        },
+        "structure_kind": "FSEP",
+        "witness_type": "npt",
+        "numerical_min_pt_eigenvalue": -1.5653203086404197e-07,
+        "witnesses": [
+          {
+            "cut": [
+              0
+            ],
+            "expectation_upper": -1.5653203070471915e-07,
+            "vector_real": [
+              0.17677669529663725,
+              0.17677669529663692,
+              0.17677669529663653,
+              -0.17677669529663675,
+              0.17677669529663675,
+              0.17677669529663675,
+              -0.17677669529663675,
+              0.17677669529663687,
+              -0.17677669529663703,
+              -0.17677669529663703,
+              -0.1767766952966371,
+              0.1767766952966371,
+              0.1767766952966371,
+              0.1767766952966371,
+              -0.1767766952966371,
+              0.1767766952966371,
+              -0.17677669529663698,
+              -0.17677669529663698,
+              -0.17677669529663703,
+              0.17677669529663703,
+              -0.17677669529663703,
+              -0.17677669529663703,
+              0.17677669529663703,
+              -0.1767766952966371,
+              -0.17677669529663703,
+              -0.17677669529663703,
+              -0.17677669529663703,
+              0.17677669529663703,
+              0.17677669529663703,
+              0.17677669529663706,
+              -0.1767766952966371,
+              0.1767766952966371
+            ],
+            "vector_imag": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "interpretation": "NPT excludes the named class only; it is not a GME certificate for BSEP"
+      },
+      "status": "certified_outside"
+    },
+    {
+      "trial_strength": 0.9411769159693353,
+      "buffer": 0.0,
+      "fit_seed": 3586537757,
+      "restart": 0,
+      "fit": {
+        "residual_extrapolated_target": 8.071508499520879e-09,
+        "status": "unresolved",
+        "seed": 3586537757,
+        "initialization": "warm start",
+        "k_requested": 16,
+        "k_actual": 16,
+        "k_effective_seed_weights": 13.206665930868231,
+        "symmetry": true,
+        "adam_steps": 2500,
+        "lbfgs_steps": 600,
+        "elapsed_seconds": 0.1052198999968823,
+        "block_jit_compile_seconds": 0.0,
+        "history": [
+          {
+            "method": "Adam",
+            "step": 50,
+            "phase": 0,
+            "residual": 7.223029785256188e-07
+          },
+          {
+            "method": "Adam",
+            "step": 100,
+            "phase": 0,
+            "residual": 7.223029785256188e-07
+          },
+          {
+            "method": "Adam",
+            "step": 150,
+            "phase": 0,
+            "residual": 7.223029785256188e-07
+          },
+          {
+            "method": "Adam",
+            "step": 200,
+            "phase": 0,
+            "residual": 7.223029785256188e-07
+          },
+          {
+            "method": "Adam",
+            "step": 250,
+            "phase": 0,
+            "residual": 7.223029785256188e-07
+          },
+          {
+            "method": "Adam",
+            "step": 300,
+            "phase": 0,
+            "residual": 7.223029785256188e-07
+          },
+          {
+            "method": "Adam",
+            "step": 350,
+            "phase": 0,
+            "residual": 7.223029785256188e-07
+          },
+          {
+            "method": "Adam",
+            "step": 400,
+            "phase": 0,
+            "residual": 7.223029785256188e-07
+          },
+          {
+            "method": "Adam",
+            "step": 450,
+            "phase": 0,
+            "residual": 7.223029785256188e-07
+          },
+          {
+            "method": "Adam",
+            "step": 500,
+            "phase": 0,
+            "residual": 7.223029785256188e-07
+          },
+          {
+            "method": "Adam",
+            "step": 550,
+            "phase": 0,
+            "residual": 7.223029785256188e-07
+          },
+          {
+            "method": "Adam",
+            "step": 600,
+            "phase": 0,
+            "residual": 7.223029785256188e-07
+          },
+          {
+            "method": "Adam",
+            "step": 650,
+            "phase": 0,
+            "residual": 7.223029785256188e-07
+          },
+          {
+            "method": "Adam",
+            "step": 700,
+            "phase": 0,
+            "residual": 7.223029785256188e-07
+          },
+          {
+            "method": "Adam",
+            "step": 750,
+            "phase": 0,
+            "residual": 7.223029785256188e-07
+          },
+          {
+            "method": "Adam",
+            "step": 800,
+            "phase": 0,
+            "residual": 7.223029785256188e-07
+          },
+          {
+            "method": "Adam",
+            "step": 850,
+            "phase": 0,
+            "residual": 7.223029785256188e-07
+          },
+          {
+            "method": "Adam",
+            "step": 900,
+            "phase": 0,
+            "residual": 7.223029785256188e-07
+          },
+          {
+            "method": "Adam",
+            "step": 950,
+            "phase": 0,
+            "residual": 7.223029785256188e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1000,
+            "phase": 0,
+            "residual": 7.223029785256188e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1050,
+            "phase": 1,
+            "residual": 7.223029785256188e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1100,
+            "phase": 1,
+            "residual": 7.223029785256188e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1150,
+            "phase": 1,
+            "residual": 7.223029785256188e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1200,
+            "phase": 1,
+            "residual": 7.223029785256188e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1250,
+            "phase": 1,
+            "residual": 7.223029785256188e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1300,
+            "phase": 1,
+            "residual": 7.223029785256188e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1350,
+            "phase": 1,
+            "residual": 7.223029785256188e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1400,
+            "phase": 1,
+            "residual": 7.223029785256188e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1450,
+            "phase": 1,
+            "residual": 7.223029785256188e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1500,
+            "phase": 1,
+            "residual": 7.223029785256188e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1550,
+            "phase": 1,
+            "residual": 7.223029785256188e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1600,
+            "phase": 1,
+            "residual": 7.223029785256188e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1650,
+            "phase": 1,
+            "residual": 7.223029785256188e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1700,
+            "phase": 1,
+            "residual": 7.223029785256188e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1750,
+            "phase": 1,
+            "residual": 7.223029785256188e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1800,
+            "phase": 1,
+            "residual": 7.223029785256188e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1850,
+            "phase": 1,
+            "residual": 7.223029785256188e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1900,
+            "phase": 1,
+            "residual": 7.223029785256188e-07
+          },
+          {
+            "method": "Adam",
+            "step": 1950,
+            "phase": 1,
+            "residual": 7.223029785256188e-07
+          },
+          {
+            "method": "Adam",
+            "step": 2000,
+            "phase": 1,
+            "residual": 7.223029785256188e-07
+          },
+          {
+            "method": "Adam",
+            "step": 2050,
+            "phase": 2,
+            "residual": 7.223029785256188e-07
+          },
+          {
+            "method": "Adam",
+            "step": 2100,
+            "phase": 2,
+            "residual": 6.225978650761509e-07
+          },
+          {
+            "method": "Adam",
+            "step": 2150,
+            "phase": 2,
+            "residual": 5.96928399360909e-07
+          },
+          {
+            "method": "Adam",
+            "step": 2200,
+            "phase": 2,
+            "residual": 5.903643969242513e-07
+          },
+          {
+            "method": "Adam",
+            "step": 2250,
+            "phase": 2,
+            "residual": 5.852365110370381e-07
+          },
+          {
+            "method": "Adam",
+            "step": 2300,
+            "phase": 2,
+            "residual": 5.814155255301658e-07
+          },
+          {
+            "method": "Adam",
+            "step": 2350,
+            "phase": 2,
+            "residual": 5.788091768142461e-07
+          },
+          {
+            "method": "Adam",
+            "step": 2400,
+            "phase": 2,
+            "residual": 5.77254771679484e-07
+          },
+          {
+            "method": "Adam",
+            "step": 2450,
+            "phase": 2,
+            "residual": 5.765048144993152e-07
+          },
+          {
+            "method": "Adam",
+            "step": 2500,
+            "phase": 2,
+            "residual": 5.762092388938082e-07
+          },
+          {
+            "method": "L-BFGS",
+            "step": 50,
+            "residual": 3.557272950264917e-07
+          },
+          {
+            "method": "L-BFGS",
+            "step": 100,
+            "residual": 1.4428270068366599e-07
+          },
+          {
+            "method": "L-BFGS",
+            "step": 150,
+            "residual": 6.454579549804173e-08
+          },
+          {
+            "method": "L-BFGS",
+            "step": 200,
+            "residual": 2.782499822782119e-08
+          },
+          {
+            "method": "L-BFGS",
+            "step": 250,
+            "residual": 2.2693038562016904e-08
+          },
+          {
+            "method": "L-BFGS",
+            "step": 300,
+            "residual": 1.998279164579609e-08
+          },
+          {
+            "method": "L-BFGS",
+            "step": 350,
+            "residual": 1.569423348706819e-08
+          },
+          {
+            "method": "L-BFGS",
+            "step": 400,
+            "residual": 1.014846019194439e-08
+          },
+          {
+            "method": "L-BFGS",
+            "step": 450,
+            "residual": 9.803843712534191e-09
+          },
+          {
+            "method": "L-BFGS",
+            "step": 500,
+            "residual": 9.214985068868874e-09
+          },
+          {
+            "method": "L-BFGS",
+            "step": 550,
+            "residual": 8.877798876848585e-09
+          },
+          {
+            "method": "L-BFGS",
+            "step": 600,
+            "residual": 8.087563926544976e-09
+          }
+        ]
+      },
+      "checkpoint": "trial025_attempt001.npz",
+      "certificate": {
+        "status": "certified",
+        "target": {
+          "n": 5,
+          "state": "Cluster",
+          "noise": "global_white",
+          "strength": 0.9411769159693353,
+          "excitations": 2,
+          "alpha": 0.5,
+          "white_floor": 0.0
+        },
+        "structure": {
+          "n": 5,
+          "kind": "FSEP",
+          "value": null,
+          "rule": "convex hull of single-qubit product states",
+          "partitions": [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ]
+          ]
+        },
+        "trial_strength": 0.9411769159693353,
+        "certified_strength": 0.9411770018736049,
+        "certifies_trial_point": false,
+        "certificate_type": "global-white residual shrink to a noisier path point",
+        "buffer": 0.0,
+        "buffer_residual_upper": 8.071509970032218e-09,
+        "original_residual_upper": 8.071509950314659e-09,
+        "buffer_margin_lower": -1.4603857734705048e-06,
+        "pauli_factor_upper": 180.9309260463783,
+        "source_file": "trial025_attempt001.npz",
+        "source_sha256": "ecc73f7b906d5071811ed919b72ee1fac5c97ec33a28972dfc85ef2df5c23ab5",
+        "elapsed_seconds": 0.020959100002073683,
+        "arithmetic_assumption": "IEEE-754 binary64 basic operations and sqrt; outward nextafter; no BLAS in interval residual reconstruction",
+        "guarantee": "Membership in the declared structure at certified_strength only; no global optimality claim",
+        "checkpoint": "trial025_attempt001.npz"
+      },
+      "trial": 25
+    }
+  ],
+  "noise_threshold_lower": 0.9411761759397065,
+  "noise_threshold_upper": 0.9411770018736049,
+  "selected_certificate": {
+    "status": "certified",
+    "target": {
+      "n": 5,
+      "state": "Cluster",
+      "noise": "global_white",
+      "strength": 0.9411769159693353,
+      "excitations": 2,
+      "alpha": 0.5,
+      "white_floor": 0.0
+    },
+    "structure": {
+      "n": 5,
+      "kind": "FSEP",
+      "value": null,
+      "rule": "convex hull of single-qubit product states",
+      "partitions": [
+        [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ]
+        ]
+      ]
+    },
+    "trial_strength": 0.9411769159693353,
+    "certified_strength": 0.9411770018736049,
+    "certifies_trial_point": false,
+    "certificate_type": "global-white residual shrink to a noisier path point",
+    "buffer": 0.0,
+    "buffer_residual_upper": 8.071509970032218e-09,
+    "original_residual_upper": 8.071509950314659e-09,
+    "buffer_margin_lower": -1.4603857734705048e-06,
+    "pauli_factor_upper": 180.9309260463783,
+    "source_file": "trial025_attempt001.npz",
+    "source_sha256": "ecc73f7b906d5071811ed919b72ee1fac5c97ec33a28972dfc85ef2df5c23ab5",
+    "elapsed_seconds": 0.020959100002073683,
+    "arithmetic_assumption": "IEEE-754 binary64 basic operations and sqrt; outward nextafter; no BLAS in interval residual reconstruction",
+    "guarantee": "Membership in the declared structure at certified_strength only; no global optimality claim",
+    "checkpoint": "trial025_attempt001.npz"
+  },
+  "attempts": 14,
+  "stop_reason": "certified interval reached requested width",
+  "certified_strength": 0.9411770018736049,
+  "threshold_gap": 8.25933898385145e-07,
+  "nontrivial_certificate": true,
+  "trials_completed": 26,
+  "visibility_lower_bound": 0.05882299812639511,
+  "metrics_at_certified_point": {
+    "fidelity_to_ideal": 0.0882347794349452,
+    "fidelity_convention": "squared Uhlmann fidelity; <psi|rho|psi> for pure ideal",
+    "purity": 0.0346020155739348,
+    "hs_distance_to_ideal": 0.9263543904489485,
+    "trace_distance_to_ideal": 0.9117652205650549,
+    "metric_status": "floating-point at the reported path point, not an exact boundary"
+  },
+  "elapsed_seconds": 2.489051099997596,
+  "block_jit_compile_seconds": 0.838027299992973,
+  "interpretation": "q_c lies in the certified interval. Failed fits are unresolved, never exclusion proofs. Smaller membership q is better.",
+  "rss_initial_mb": 508.2421875,
+  "rss_peak_mb": 538.703125,
+  "memory_measurement": "process RSS sampled every 50 ms; includes existing caches; excludes GPU VRAM"
+}

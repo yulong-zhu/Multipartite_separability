@@ -1,0 +1,3 @@
+# Optional Figure 1 export only; training and verification do not need Matplotlib.
+# Tested alongside the existing root requirements; no automatic environment changes.
+matplotlib==3.10.9

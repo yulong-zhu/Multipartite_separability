@@ -1,0 +1,4 @@
+# Preserve the user's existing versions. Core imports NumPy/JAX/Optax only.
+numpy==1.26.3
+scipy==1.11.4
+qutip==5.0.0a2

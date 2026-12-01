@@ -1,0 +1,30 @@
+[
+  {
+    "case": "K32_L1200_high",
+    "n": 10,
+    "state": "Dicke",
+    "start": 0.9990234375,
+    "seed": 42,
+    "k": 32,
+    "k_actual": 32,
+    "lbfgs_steps": 1200,
+    "precision": "high",
+    "reused_from": "",
+    "error": "",
+    "status": "verified",
+    "visibility_lower_bound": 0.0011686404504173125,
+    "noise_threshold_lower": 0.997917759503052,
+    "noise_threshold_upper": 0.9988313595495827,
+    "threshold_gap": 0.0009136000465307381,
+    "search_seconds": 12570.109245600004,
+    "verification_seconds": 1201.5554089999641,
+    "total_seconds": 13771.839378799981,
+    "rss_peak_mb": 812.6640625,
+    "stop_reason": "trial budget",
+    "search_json": "C:\\Users\\zhu\\Desktop\\Sep_test_GD\\separability_noise_suite\\my_noise_results\\auto_grid_n5plus_N10_Dicke_86ba2ee52401\\FSEP_20261022_112428_f8e22eb2\\search.json",
+    "fit_attempts": 39,
+    "adam_steps_used": 97500,
+    "lbfgs_steps_used": 42800,
+    "finished_at": "2026-10-22T15:14:00+09:00"
+  }
+]
